@@ -315,3 +315,7 @@ code.x-c{font:400 .86em var(--mono);background:var(--pn2);border:1px solid var(-
 .x-sec>*+.x-tw,.x-sec>*+.x-g2,.x-sec>*+.x-g3{margin-top:18px}
 .kit .x-hd .x-menu{display:none}
 @media (max-width:980px){.kit .x-hd .x-menu{display:grid}}
+
+/* Brand identity: a real button in the header, shortened to "Brand" on phones */
+.x-hd .x-bi{flex:none}
+@media (max-width:640px){.x-bi .x-long{display:none}.x-hd .btn.sm{padding:6px 10px}}
