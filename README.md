@@ -1,6 +1,6 @@
 # AlterX Interface v1.0
 
-**Live:** https://alterx-interface-v1-0.vercel.app/ · The app: https://alterx-interface-v1-0.vercel.app/app/ · Sister site: https://alterx-brand-identity.vercel.app/
+**Live:** https://alterx-interface-v10.vercel.app/ · The app: https://alterx-interface-v10.vercel.app/app/ · Sister site: https://alterx-brand-identity.vercel.app/
 
 The website for the AlterX interface: the live app at `/app/`, and a guide to every part of it.
 
