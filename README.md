@@ -1,5 +1,7 @@
 # AlterX Interface v1.0
 
+**Live:** https://alterx-interface-v1-0.vercel.app/ · The app: https://alterx-interface-v1-0.vercel.app/app/ · Sister site: https://alterx-brand-identity.vercel.app/
+
 The website for the AlterX interface: the live app at `/app/`, and a guide to every part of it.
 
 | Page | URL |
@@ -19,7 +21,7 @@ The website for the AlterX interface: the live app at `/app/`, and a guide to ev
 | Tokens (CSS and JSON) | `/tokens/` |
 
 It is a plain static site in `public/`: HTML, CSS and JS, no framework and no build step on the server.
-Sister site: [AlterX brand identity](https://github.com/SyedAmeenAli/alterx-Brand-Identity-).
+Sister site: [AlterX brand identity](https://alterx-brand-identity.vercel.app/).
 
 ## Run it locally
 
