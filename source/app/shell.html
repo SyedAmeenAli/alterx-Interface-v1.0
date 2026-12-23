@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AlterX</title>
+<style>
+__CSS__
+</style>
+</head>
+<body class="t-arcade">
+<aside class="side">
+  <div class="brand" id="brand"><canvas id="brandMk" width="16" height="16"></canvas>AlterX</div>
+  <button class="btn hi newreq" id="newReq">New request <kbd>N</kbd></button>
+  <nav class="nav" id="nav"></nav>
+  <div class="sl lab">Recent chats</div>
+  <div class="hist" id="hist"></div>
+  <div class="sfoot"><div class="who"><b>You</b>billing-service · owner</div>
+    <button class="ibtn" id="sndBtn" title="Sound on or off (M)" aria-label="Sound"></button>
+    <button class="ibtn" id="helpBtn" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts"><span class="px" style="font-size:13px">?</span></button></div>
+</aside>
+
+<main>
+  <div class="top">
+    <button class="ibtn menu" id="menu" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <span class="tt" id="topT">Home</span><span class="ts" id="topS">billing-service</span><span class="sp"></span>
+    <button class="tplbtn" id="tplBtn" title="Change template (P)"><span class="dot"></span><span id="tplName">Arcade</span><span class="mu">▾</span></button>
+    <button class="search" id="openPal"><span>Search or jump to…</span><kbd>Ctrl</kbd><kbd>K</kbd><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></button>
+  </div>
+  <div class="view" id="vHome"></div>
+  <div class="view" id="vChat" hidden><div class="chat" id="chat"></div></div>
+  <div class="dock" id="dock" hidden>
+    <div class="comp"><textarea id="inC" rows="1" placeholder="Reply to AlterX"></textarea>
+      <div class="crow"><span class="lab" id="mode">Connecting</span><span class="sp"></span><button class="btn hi sm" id="sendC" disabled>Send <kbd>↵</kbd></button></div></div>
+    <div class="foot">AlterX shows the plan and the cost before it runs, and asks before anything consequential.</div>
+  </div>
+  <div class="view" id="vRun" hidden></div>
+  <div class="view" id="vRuns" hidden></div>
+  <div class="view" id="vAgents" hidden></div>
+  <div class="view" id="vFlows" hidden></div>
+  <div class="view" id="vScore" hidden></div>
+  <div class="view" id="vSettings" hidden></div>
+  <div class="view" id="vGuide" hidden></div>
+</main>
+
+<div class="ovl" id="palO" hidden><div class="pal"><input id="palI" placeholder="Type a command, a run number or a page" autocomplete="off"><ul id="palL"></ul></div></div>
+<div class="ovl" id="helpO" hidden><div class="pn help" id="helpP"></div></div>
+<div class="boot" id="boot" hidden><div class="in"><canvas id="bootMk" width="22" height="22"></canvas><h1>AlterX</h1><div class="ps">Press start</div><div class="sm">Click, or press any key. Sound plays from here on; turn it off with M.</div></div></div>
+<div class="ovl" id="tplO" hidden><div class="pn tpo"><div class="row"><div><span class="lab">Templates</span><h2 class="h" style="margin-top:6px">Choose how AlterX looks</h2></div><span class="sp"></span><button class="btn sm" id="tplX">Close <kbd>Esc</kbd></button></div><p style="color:var(--mu);margin:8px 0 18px">Same app, same features and the same colours. Only the fonts, shapes and words change, from a full game to a plain work tool. Your runs, agents and settings carry over. The dots show how game-like each one is.</p><div class="tpgrid" id="tplG"></div></div></div>
+<div id="tour" hidden><div id="tourHole"></div><div id="tourCard"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+__JS__
+</script>
+</body>
+</html>

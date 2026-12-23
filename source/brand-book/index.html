@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AlterX strategy and brand book</title>
+<meta name="description" content="AlterX strategy and brand book: strategy, system architecture, dashboard, audiences, logo, colour, type, imagery, voice, applications and roadmap.">
+<meta name="claude:search" content="The AlterX strategy and brand book, a dark editorial guide with a chapter sidebar. Readers move through the strategy, a clickable architecture diagram, an interactive run dashboard where they approve steps, personas, the roadmap and metrics, and the brand identity: living glass mark, colour, type, imagery, voice and downloads. Also called a brand guidelines portal, brand book or product strategy deck.">
+<link rel="icon" href="assets/img/mark.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="appkit.css">
+</head>
+<body>
+<button class="menu" id="menu" aria-label="Open menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+<div class="shell">
+<aside class="side" id="side">
+  <div class="brand"><div class="tile"><img src="assets/img/mark.png" alt=""></div><div><b>AlterX</b><span>Strategy and brand book · v2.0</span></div></div>
+  <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search" aria-label="Search the guidelines"><kbd>/</kbd></label>
+  <nav id="nav" aria-label="Chapters"></nav>
+  <div class="sfoot">
+    <div class="seg" role="group" aria-label="Theme">
+      <button data-th="light" class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Light</button>
+      <button data-th="dark"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>Dark</button>
+    </div>
+    <small><span>Maintained by the AlterX brand team</span><span>Dec 2026</span></small>
+  </div>
+</aside>
+
+<main id="main">
+
+<!-- ================= INTRODUCTION ================= -->
+<section class="page" id="p-overview" data-photo="hero-ice">
+  <div class="hero" id="heroMain">
+    <img src="assets/photo/sea.jpg" alt="Dark sea at night, light catching the ripples">
+    <canvas class="live" id="heroMark" aria-label="The AlterX mark. Move the pointer over it."></canvas>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Version 2.0 · December 2026</span></div>
+    <div class="hint"><i></i>The mark is alive. Hover, press, release.</div>
+    <h1>Intent in.<br>Proof out.</h1>
+    <div class="cap">AlterX is the governed layer between what you want built and the AI agents that build it. This book holds the strategy, the system and the identity in one place.
+      <div class="stats"><div><b>14</b><span>chapters</span></div><div><b>4</b><span>layers</span></div><div><b>3</b><span>audiences</span></div><div><b>1</b><span>accent</span></div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="idea">
+    <div class="sh"><h2>Software that builds software, with people in charge.</h2><p>You describe what you want. AI agents do the work. AlterX plans it, checks each step and keeps the record, so you stay in control. Its mark is a piece of glass, and the identity is built on what glass does to light.</p></div>
+    <div class="idea">
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:30px">
+        <p class="big">Intent goes in raw. The Brain bends it into a plan, the Harness tests every step against its edges, and what comes out is <em>work you can prove</em>.</p>
+        <p class="muted small" style="margin:0">We call it a study in transmission. It is why our photography is always real light through real glass or water, why our pattern is made of tiny marks that turn mint only where light is brightest, and why the mark itself moves like glass under your hand. The same idea runs the product: nothing reaches you until it has passed through.</p>
+      </div>
+      <div class="trans"><canvas id="ideaField" style="position:absolute;inset:0;width:100%;height:100%"></canvas>
+        <div class="steps"><div><span class="lab" style="color:#A5ADA8">01</span><b>Describe</b>A spec, a design, a goal</div><div><span class="lab" style="color:#A5ADA8">02</span><b>Plan and run</b>Brain plans, Harness runs</div><div><span class="lab" style="color:#35EFC0">03</span><b>Approve</b>Verified, on the record</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="manifesto">
+    <div class="quote dark"><span class="lab">Why now</span>
+      <blockquote>Software is moving from coordinated by hand to orchestrated by design.</blockquote>
+      <div class="beliefs" id="beliefs"></div></div>
+  </div>
+
+  <div class="sec" id="values">
+    <div class="sh"><h2>What we stand for</h2><p>Four principles every page, post, log line and product screen should pass.</p></div>
+    <div class="grid g4" id="valGrid"></div>
+  </div>
+
+  <div class="sec" id="contents">
+    <div class="sh"><h2>In this book</h2><p>Fourteen chapters in three parts: the business, the brand, and what happens next. Start anywhere; each one stands on its own.</p></div>
+    <div class="toc" id="toc"></div>
+    <div class="card legend"><span class="lab">How to read the tags</span><div id="legend"></div><p class="muted small" style="margin:0">Decided by the team: Linux first, command line first, open-weights models, bring your own API key, plugins, structured output and reusable development templates. Everything else is proposed or open.</p></div>
+  </div>
+</section>
+
+<!-- ================= STRATEGY ================= -->
+<section class="page" id="p-strategy" data-photo="curve">
+  <div class="hero lightimg"><img src="assets/photo/curve.jpg" alt="Curved glass throwing soft lines of light and shadow across a table">
+    <div class="top"><img src="assets/img/wordmark-ink.png" alt="AlterX"><span>Chapter 01</span></div>
+    <h1>Strategy</h1><p class="cap">Why AlterX exists, where it sits, and the one missing place that every other problem traces back to.</p></div>
+
+  <div class="sec" id="purpose">
+    <div class="sh"><h2>What we are for</h2><p>Four sentences hold the whole company. Read them in order: each one is narrower and more concrete than the one before.</p></div>
+    <div class="stmt">
+      <div><span>Purpose</span><p>To make building software a matter of <em>direction</em>, not coordination.</p></div>
+      <div><span>Mission</span><p>One controllable layer to plan, run, verify and govern AI-driven software delivery.</p></div>
+      <div><span>Vision</span><p>Software that builds, runs and repairs itself, under human direction.</p></div>
+      <div><span>Promise</span><p>From intent to verified execution.</p></div>
+    </div>
+    <p class="sample"><i class="ev p">Proposed</i> Draft statements for founder review.</p>
+  </div>
+
+  <div class="sec" id="problem">
+    <div class="quote"><span class="lab">The problem, in one sentence</span>
+      <blockquote>People who build software with AI have no single, governed place where the plan, the agents, the tools, the cost and the approvals meet.</blockquote>
+      <p>Friction, cost, fragmentation, quality, governance: every other problem is a symptom of that missing place. <i class="ev h">Hypothesis</i></p></div>
+    <div class="essay">
+      <div><h3>The hard part was never the typing.</h3><p>Plans, specs, tools, models, reviews and budgets live in different places, held together by people. Writing code is a fraction of the work; the rest is coordination: who does what, with which tool, checked how, at what cost.</p></div>
+      <div><h3>Friction lives in the handoffs.</h3><p>Every time work passes from one person or tool to the next, intent, context or state can be dropped. An orchestrator's job is to carry the spec and the state through every stage, so nothing has to be pasted across by hand.</p></div>
+    </div>
+    <div class="chain" id="chain"></div>
+    <p class="sample">A generic chain drawn for illustration. The friction points are design hypotheses; nothing has been measured yet.</p>
+  </div>
+
+  <div class="sec" id="positioning">
+    <div class="sh"><h2>Where we sit</h2><p>A governed layer above the tools developers already use. Not another chatbot, not another framework.</p></div>
+    <div class="posi">
+      <div class="card"><span class="lab">Positioning statement</span>
+        <p class="big">For developers and engineering teams who need AI agents to deliver software under control, AlterX is a Linux-native orchestration layer that plans, executes, verifies and governs the work.</p>
+        <p class="muted">Unlike single-session coding assistants, it coordinates many agents, models and tools through reusable development templates, with approval and cost visible at every stage.</p>
+        <div class="obs" id="obs"></div>
+      </div>
+      <figure class="map card"><svg id="pmap" viewBox="0 0 520 440" role="img" aria-label="Map of the landscape: AlterX targets the area that is both multi-agent and command-line first, which looks less occupied."></svg>
+        <figcaption>Placement is a qualitative reading of official documentation (16 Dec 2026), not market data. The open corner is a reason to test, not a claim to uniqueness. <i class="ev r">Researched</i> <i class="ev h">Hypothesis</i></figcaption></figure>
+    </div>
+  </div>
+
+  <div class="sec" id="promises">
+    <div class="sh"><h2>Four promises</h2><p>What AlterX commits to, in the words we would put on a wall. The framing stays positive: it helps people build; it is never pitched as replacing them.</p></div>
+    <div class="prom" id="prom"></div>
+    <div class="grid g2" style="margin-top:12px">
+      <div class="card"><span class="lab">We will</span><ul class="ticks" id="willY"></ul></div>
+      <div class="card"><span class="lab">We will not</span><ul class="ticks no" id="willN"></ul></div>
+    </div>
+  </div>
+
+  <div class="sec" id="personality">
+    <div class="sh"><h2>How AlterX carries itself</h2><p>How AlterX would behave if it were a person: precise, calm and confident, never loud.</p></div>
+    <div class="pers">
+      <div class="card" id="spec"></div>
+      <div class="card isnot"><div><span class="lab">AlterX is</span><ul id="isY"></ul></div><div><span class="lab">AlterX is not</span><ul id="isN"></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SYSTEM ================= -->
+<section class="page" id="p-system" data-photo="grade-ink">
+  <div class="hero"><img src="assets/photo/grade-ink.jpg" alt="Curved glass in deep shadow, its edges catching thin lines of light"><canvas class="fld" id="fldSys"></canvas>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Chapter 02</span></div>
+    <h1>System</h1><p class="cap">Four layers, one loop. Intent flows down as structured actions; results, cost and logs flow back up, so the person at the top always sees what happened.</p></div>
+
+  <div class="sec" id="architecture">
+    <div class="sh"><h2>The architecture</h2><p>Click a layer. Each one does a single job; governance runs through all four. Solid outlines are decided by the team, dashed ones are proposed or open.</p></div>
+    <div class="arch">
+      <figure class="archfig"><svg id="archSvg" viewBox="0 0 900 560" role="img" aria-label="Architecture: inputs enter the Experience layer, the Brain plans and emits JSON actions, the Harness executes them through the Ecosystem of plugins and models, and verified work, a run log and a cost record come out. A translator turns the Brain's JSON into plain English. Governance spans every layer."></svg>
+        <figcaption>A concept diagram, not a specification. The surface of the Experience layer (CLI, TUI or web) is still open.</figcaption></figure>
+      <div class="card archp" id="archP" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div class="sec" id="loop">
+    <div class="sh"><h2>Execute, observe, rate, repeat</h2><p>The Harness never trusts a first attempt. Each step is rated; below the bar it retries or self-heals, and after N tries it stops and asks a person.</p></div>
+    <div class="loopw">
+      <div class="loopv" id="loopV">
+        <div class="lnode" data-k="plan"><b>Plan</b><span>Brain emits a JSON action</span></div>
+        <div class="lnode" data-k="exec"><b>Execute</b><span>Routed to a tool or agent</span></div>
+        <div class="lnode" data-k="ver"><b>Verify</b><span>Result rated against criteria</span></div>
+        <div class="lnode" data-k="acc"><b>Accept</b><span>Evidence kept, next stage</span></div>
+        <div class="lback"><i></i>below threshold: retry or self-heal</div>
+        <div class="lback b2"><i></i>after N tries: ask a person</div>
+      </div>
+      <div class="card loopc">
+        <span class="lab">Try it</span>
+        <label>Pass threshold<output id="oThr">6 / 10</output><input type="range" id="sThr" min="3" max="9" value="6"></label>
+        <label>Tries before a person<output id="oN">3</output><input type="range" id="sN" min="1" max="5" value="3"></label>
+        <div class="row"><button class="btn dark" id="loopGo">Run one task</button><button class="btn" id="loopClr">Clear</button></div>
+        <pre class="term sm" id="loopLog" aria-live="polite">Press “Run one task”.</pre>
+        <p class="sample" style="margin:0">Scores are random samples. The notes give 6 out of 10 as an example threshold; the real value and N are <i class="ev o">Open</i></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="ladder">
+    <div class="sh"><h2>A ladder of trust</h2><p>One yes-or-no switch either blocks useful work or allows dangerous work. Levels treat each action by its consequence. Pick an action to see where it lands.</p></div>
+    <div class="lad">
+      <div class="ladl" id="ladL"></div>
+      <div class="card"><span class="lab">An agent wants to…</span><div class="acts" id="acts"></div>
+        <div class="ladout" id="ladOut"></div></div>
+    </div>
+    <p class="sample"><i class="ev p">Proposed</i> Levels and examples are a starting vocabulary. Which actions run without approval is still <i class="ev o">Open</i></p>
+  </div>
+
+  <div class="sec" id="routing">
+    <div class="sh"><h2>Route by task, not by habit</h2><p>Cheaper models take simple work, stronger ones take complex work, and every call is priced and recorded. AlterX stays model-agnostic: it knows what each model can and cannot do.</p></div>
+    <div class="flow" id="route"></div>
+    <div class="grid g2" style="margin-top:12px">
+      <div class="card"><span class="lab">Agents</span><div class="agents" id="agentTree"></div><p class="muted small" style="margin:14px 0 0">Role agents come from a stronger model <i class="ev c">Confirmed</i>. The roster and the Verifier are examples <i class="ev p">Proposed</i></p></div>
+      <div class="card"><span class="lab">Policy rules</span>
+        <div class="nest"><div>Organisation<div>Project<div>Run</div></div></div></div>
+        <ul class="ticks" style="margin-top:14px"><li>The narrower policy wins.</li><li>Deny beats ask beats allow.</li><li>Every decision is written to the audit record.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DASHBOARD ================= -->
+<section class="page" id="p-console" data-photo="hero-ice">
+  <div class="hero"><img src="assets/photo/hero-ice.jpg" alt="Stacked ice cubes on black, light trapped in their fractures"><canvas class="fld" id="fldCon"></canvas>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Chapter 03</span></div>
+    <h1>Dashboard</h1><p class="cap">What is running, what it has cost and what needs you, in one plain sentence. The command line ships first; this is how the same run could read in a browser.</p></div>
+
+  <div class="sec" id="console">
+    <div class="sh"><h2>One sentence</h2><p>The whole run, said in one sentence that stays true as the run moves. Tap any underlined word for the evidence behind it. When the run needs you, the sentence says so, and that is the only place mint appears.</p></div>
+    <div class="sn" id="con">
+      <div class="sn-meta"><span class="sn-id"><img src="assets/img/mark.png" alt="">AlterX</span><span>Run <i class="num">0042</i> · billing-service · standard-sdlc</span><span class="num" id="snTime">12:04</span></div>
+      <p class="sn-s" id="snSent" aria-live="polite"></p>
+      <div class="sn-d" id="snDet"></div>
+    </div>
+    <div class="row" style="margin-top:12px"><button class="btn" id="cnReplay"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg>Replay the run</button><span class="sample" style="margin:0">Sample data: run numbers, packages, timings and costs are invented to show behaviour. The web console itself is a concept <i class="ev o">Open</i></span></div>
+    <div class="anno" id="anno"></div>
+  </div>
+
+  <div class="sec" id="cli">
+    <div class="sh"><h2>Same run, on the command line</h2><p>The confirmed first surface. Plan before run, cost before run, ask at the right level, plain words, and everything recorded.</p></div>
+    <div class="clig">
+<pre class="term big"><span class="d">$</span> alterx run specs/billing.md --workflow standard-sdlc
+
+<span class="d">plan  </span> 6 stages · 4 agents · 2 tool gaps
+<span class="d">models</span> core: open-weights · translator: low-cost
+<span class="d">cost  </span> est. $0.84 – $1.40 · budget $5.00
+
+<span class="m">[ ok ]</span> 01 spec review
+<span class="m">[ ok ]</span> 02 design
+<span class="y">[ &gt;&gt; ]</span> 03 build  ████████░░░░ 55%
+       dev-1: editing src/billing.py
+<span class="w">[ !! ]</span> L2 · install package "decimal-tools"
+<span class="d">?</span> Approve? [y]es [n]o [d]etails [a]lways this run
+<span class="d">&gt;</span> d
+  Adds one dependency. Reversible. Not used elsewhere.
+  Cost: none. Recorded in run log #0042.
+<span class="d">&gt;</span> y
+<span class="m">[ ok ]</span> 03 build · verifier 7/10 · pass
+<span class="r">[ xx ]</span> 04 test  12/14 · retry 1 of 3, other model
+<span class="m">[ ok ]</span> 04 test  14/14</pre>
+      <div class="card"><span class="lab">Terminal grammar</span>
+        <table class="spec" style="margin-top:10px"><tr><td><code class="tk m">[ ok ]</code> done</td><td>success</td></tr><tr><td><code class="tk y">[ &gt;&gt; ]</code> running</td><td>live</td></tr><tr><td><code class="tk w">[ !! ]</code> waiting on you</td><td>warning</td></tr><tr><td><code class="tk r">[ xx ]</code> failed or retrying</td><td>error</td></tr><tr><td><code class="tk">[ .. ]</code> queued</td><td>muted</td></tr></table>
+        <ul class="ticks" style="margin-top:16px"><li>Colour is optional; the text token carries the meaning.</li><li>Respect NO_COLOR and 16-colour terminals.</li><li>One line per event; details behind a flag.</li><li>Numbers set in Switzer so they line up; words set in Chillax.</li></ul>
+        <p class="sample">Command names, flags and numbers are placeholders. <i class="ev c">Confirmed</i> CLI first · <i class="ev p">Proposed</i> grammar</p></div>
+    </div>
+  </div>
+
+  <div class="sec" id="estimates">
+    <div class="sh"><h2>Cost you can read</h2><p>A range before the run, a fact after it, and the gap between them kept in view. If a stage is always under-estimated, the method gets fixed, not the person.</p></div>
+    <div class="grid g2">
+      <div class="card"><span class="lab">Worked example · one model</span>
+        <table class="t" style="margin-top:8px"><thead><tr><th>Step</th><th>Sum</th><th>Result</th></tr></thead><tbody id="wex"></tbody></table>
+        <p class="sample">Rates from the Ergo 1.0 model card on Amazon Bedrock, read 16 Dec 2026 <i class="ev r">Researched</i>. Token counts (200k in, 20k out per stage) are invented for the example. This is how to calculate, not a forecast.</p></div>
+      <div class="card formula"><span class="lab">The number we would steer by</span>
+        <div class="fx"><span>Cost per verified task</span><b>=</b><div><p>Σ tokens × price + retries + infrastructure + review time</p><p>verified tasks</p></div></div>
+        <p class="muted small">Dividing by tasks that pass their checks, not tasks attempted, stops cheap failures from looking efficient. A cheap task that fails is not cheap.</p>
+        <p class="sample"><i class="ev p">Proposed</i> north-star metric. What counts as “verified” is still <i class="ev o">Open</i></p></div>
+    </div>
+  </div>
+
+  <div class="sec" id="surfaces2">
+    <div class="sh"><h2>Three surfaces, one model underneath</h2><p>Design the plan, the approval and the cost model once, then express them first in the CLI. Pick a second surface only once interviews say who needs it.</p></div>
+    <div class="surf3" id="surf3"></div>
+  </div>
+</section>
+
+<!-- ================= AUDIENCES ================= -->
+<section class="page" id="p-people" data-photo="grade-mist">
+  <div class="hero lightimg"><img src="assets/photo/grade-mist.jpg" alt="Curved glass graded to a pale mist">
+    <div class="top"><img src="assets/img/wordmark-ink.png" alt="AlterX"><span>Chapter 04</span></div>
+    <h1>Audiences</h1><p class="cap">Three people we think AlterX serves, and an honest plan to find out. Every line here is a hypothesis: no one has been interviewed yet.</p></div>
+
+  <div class="sec" id="personas">
+    <div class="sh"><h2>Three provisional personas</h2><p>Archetypes, not people. They carry no names, ages or quotes. Choose one to read their pains, needs and the first question we would ask them.</p></div>
+    <div class="pers3" id="pers3" role="tablist" aria-label="Personas"></div>
+    <div class="pdet card" id="pdet" role="tabpanel"></div>
+  </div>
+
+  <div class="sec" id="jobs">
+    <div class="sh"><h2>Jobs to be done</h2><p>The progress each person wants to make, written as “When… I want… so I can…”. They describe a goal, never a feature.</p></div>
+    <div class="grid g3" id="jobsG"></div>
+  </div>
+
+  <div class="sec" id="needs">
+    <div class="sh"><h2>Needs, by persona</h2><p>How strongly each person might need each thing. Plan, approval and verification matter to everyone; audit leans to the lead, plain language to the owner, low setup to the solo builder.</p></div>
+    <div class="card tscroll"><table class="heat" id="heat"><thead><tr><th>Need</th><th>A · Solo</th><th>B · Lead</th><th>C · Owner</th></tr></thead><tbody></tbody></table>
+      <div class="row" style="margin-top:14px"><span class="hk s">Strong</span><span class="hk m">Moderate</span><span class="hk w">Weak</span><span class="sample" style="margin:0 0 0 auto"><i class="ev h">Hypothesis</i> Each cell is re-scored after the first interviews.</span></div></div>
+  </div>
+
+  <div class="sec" id="research">
+    <div class="sh"><h2>How we will find out</h2><p>The next useful step is eight conversations, not another document. Five to eight people per audience give direction, not statistics.</p></div>
+    <div class="grid g2">
+      <div class="card"><span class="lab">Seven questions</span><ol class="qs" id="qs"></ol></div>
+      <div class="card"><span class="lab">Eight weeks, proposed</span><div class="gantt" id="gantt"></div><p class="sample">No dates are committed. It depends on founder time, a way to recruit and a prototype by week six.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOGO ================= -->
+<section class="page" id="p-logo" data-photo="logo-cube">
+  <div class="hero lightimg"><img src="assets/photo/logo-cube.jpg" alt="Light through a glass vessel casting caustics on a white table">
+    <div class="top"><img src="assets/img/wordmark-ink.png" alt="AlterX"><span>Chapter 05</span></div>
+    <h1>Logo</h1><p class="cap">A four-point star of glass. No two arms are the same length, so it always looks caught mid-move.</p></div>
+
+  <div class="sec" id="construction">
+    <div class="sh"><h2>Construction</h2><p>Measured from the master artwork. Two axes cross off-centre; the arms run 141 to 179 units. Switch the layers on and off to see how it is built.</p></div>
+    <div class="cons" id="cons" data-l="geo">
+      <div class="row" id="consT" style="margin-bottom:14px"><button class="pill on" data-l="geo">Geometry</button><button class="pill" data-l="grid">Grid</button><button class="pill" data-l="clear">Clearspace</button></div>
+      <div class="stage"><div class="art"><img src="assets/img/mark.png" alt="AlterX mark">
+        <svg class="ov" viewBox="-67.8 -55.6 474.6 389.2" aria-hidden="true">
+          <g class="grd" id="grd"></g>
+          <g class="clr"><rect x="-34.75" y="-34.75" width="408.5" height="347.5"/><text x="-30" y="-40">x = 1u</text><text x="342" y="330">1u = arm waist</text></g>
+          <g class="geo">
+            <line x1="232" y1="-40" x2="137" y2="318"/><line x1="-50" y1="160" x2="389" y2="177"/>
+            <circle cx="178" cy="139" r="179" stroke-dasharray="3 5"/><circle cx="178" cy="139" r="38"/>
+            <circle class="tip" cx="221" cy="1" r="3.5"/><circle class="tip" cx="338" cy="175" r="3.5"/><circle class="tip" cx="148" cy="277" r="3.5"/><circle class="tip" cx="1" cy="162" r="3.5"/><circle class="tip" cx="178" cy="139" r="2.5"/>
+            <text x="238" y="-28">AXIS A · 14.8° LEAN</text><text x="300" y="196">AXIS B · 2.2°</text>
+            <text x="230" y="14">144</text><text x="342" y="166">164</text><text x="156" y="292">141</text><text x="-38" y="152">179</text><text x="186" y="128">CORE r 38</text>
+          </g>
+        </svg></div></div>
+      <div class="facts"><div><b>4</b><span>arms, none equal</span></div><div><b>14.8°</b><span>lean of the main axis</span></div><div><b>1.22 : 1</b><span>mark width to height</span></div><div><b>1u</b><span>clearspace, the arm waist</span></div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="living">
+    <div class="sh"><h2>The living mark</h2><p>On screen the mark behaves like glass under a hand. It leans toward the pointer, the nearest arm reaches for it, the far side draws in. Press to squash it; let go and a ripple runs through.</p></div>
+    <div class="living">
+      <div class="lstage" id="lstage"><img src="assets/photo/sea.jpg" alt=""><canvas id="lmark" aria-label="Interactive AlterX mark"></canvas><span class="cur" id="lcur"></span>
+        <div class="tag"><i id="tg0" class="on">Idle · breathe</i><i id="tg1">Hover · reach</i><i id="tg2">Press · squash</i><i id="tg3">Release · ripple</i></div>
+        <button class="btn demo" id="demo"><svg viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></svg>Play demo</button></div>
+      <div class="card ctl">
+        <span class="lab">Tune it</span>
+        <label>Reach<output id="oReach">0.26</output><input type="range" id="sReach" min="0" max=".5" step=".01" value=".26"></label>
+        <label>Follow<output id="oFollow">0.20</output><input type="range" id="sFollow" min="0" max=".45" step=".01" value=".2"></label>
+        <label>Squash on press<output id="oSquash">0.84</output><input type="range" id="sSquash" min=".6" max="1" step=".01" value=".84"></label>
+        <label>Spring<output id="oSpring">170</output><input type="range" id="sSpring" min="60" max="320" step="5" value="170"></label>
+        <label>Light split<output id="oChroma">1.0</output><input type="range" id="sChroma" min="0" max="2.5" step=".1" value="1"></label>
+        <div class="row"><button class="btn" id="lReset">Reset to spec</button></div>
+        <table class="spec"><tr><td>Hover scale</td><td>1.10</td></tr><tr><td>Follow distance</td><td>20% · max 22% of stage</td></tr><tr><td>Reach radius</td><td>0.55 × mark height</td></tr><tr><td>Lean</td><td>pointer speed · max 18°</td></tr><tr><td>Stretch</td><td>along motion · max 20%</td></tr><tr><td>Ripple</td><td>15 rad/s · decays in 0.4 s</td></tr><tr><td>Idle breath</td><td>±1.8% · 4.5 s cycle</td></tr></table>
+      </div>
+    </div>
+    <p class="sample">Use the living mark on dark surfaces only: hero areas, splash screens, the reel. Everywhere else the mark is still. Reduced-motion settings turn it off.</p>
+  </div>
+
+  <div class="sec" id="lockups">
+    <div class="sh"><h2>Lockups</h2><p>Glass on ink is the hero. Flat black and flat white are the working versions for print, product chrome and anywhere glass will not reproduce.</p></div>
+    <div class="lockups">
+      <div class="lk ink"><img src="assets/img/lockup.png" alt="AlterX lockup, glass on ink"><span>Glass · Ink #090B0A</span></div>
+      <div class="lk"><img class="p" src="assets/photo/dl-wave.jpg" alt=""><img src="assets/img/lockup.png" alt="AlterX lockup on photography"><span style="color:#A5ADA8">Glass · on Ink-graded photography</span></div>
+      <div class="lk lt"><img class="inkimg" src="assets/img/lockup.png" alt="AlterX lockup in black"><span>Black · Soft white #F5F6F3</span></div>
+      <div class="lk gr"><img class="whiteimg" src="assets/img/lockup.png" alt="AlterX lockup in white"><span>White · Graphite #171D19</span></div>
+    </div>
+  </div>
+
+  <div class="sec" id="playground">
+    <div class="sh"><h2>Playground</h2><p>Try the lockup on any colour or brand photo before you ship. On light backgrounds it switches to the black version to keep contrast.</p></div>
+    <div class="pg">
+      <div class="pgs" id="pgs"><img class="bg" id="pgBg" alt=""><img class="lock" id="pgL" src="assets/img/lockup.png" alt="AlterX lockup"></div>
+      <div class="card" style="display:flex;flex-direction:column;gap:16px">
+        <span class="lab">Brand photography</span><div class="thumbs" id="pgT"></div>
+        <span class="lab">Colour</span><div class="sws" id="pgS"></div>
+        <label class="row small"><input type="color" id="pgC" value="#1F6B52" style="width:40px;height:30px;border:0;background:none;padding:0"> Any colour</label>
+        <label class="btn" style="position:relative">Use your own image<input type="file" id="pgF" accept="image/*" style="position:absolute;inset:0;opacity:0;cursor:pointer"></label>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="clearspace">
+    <div class="sh"><h2>Clearspace and size</h2><p>Keep 1u clear on every side, where 1u is the width of an arm at its waist. Never smaller than the sizes below.</p></div>
+    <div class="grid g2">
+      <div class="clear"><div class="box"><img src="assets/img/lockup.png" alt="Lockup inside its clearspace"><span class="x" style="left:8px;top:6px">1u</span><span class="x" style="right:8px;bottom:6px">1u</span></div></div>
+      <div class="card"><div class="size">
+        <div><img src="assets/img/lockup.png" alt="" style="width:160px;background:#090B0A;padding:10px;border-radius:8px"><span class="lab">Lockup · 120 px / 30 mm</span></div>
+        <div><img src="assets/img/mark.png" alt="" style="width:32px;background:#090B0A;padding:4px;border-radius:7px"><span class="lab">Mark · 24 px / 6 mm</span></div>
+        <div><img src="assets/img/mark.png" alt="" style="width:20px;background:#090B0A;padding:3px;border-radius:5px"><span class="lab">Favicon · 16 px</span></div>
+      </div><p class="muted small" style="margin:24px 0 0">Below 24 px the glass turns to mush. Use the flat white mark on ink there.</p></div>
+    </div>
+  </div>
+
+  <div class="sec" id="inuse">
+    <div class="sh"><h2>In use</h2><p>Where the mark shows up most: the browser tab, the home screen, the avatar.</p></div>
+    <div class="inuse">
+      <div class="card" style="padding:16px"><div class="tab"><div class="t"><img src="assets/img/mark.png" alt="">AlterX · Run 0082</div><div class="t o">Pull request #412</div></div><div class="tabpg"><div class="url">alterx.dev/runs/0082</div><b>Run 0082 · verified</b><span>6 of 6 stages passed · $0.91 of $5.00</span></div></div>
+      <div class="card"><div class="appi"><div><img src="assets/img/mark.png" alt=""></div><div class="l"><img class="inkimg" src="assets/img/mark.png" alt=""></div></div></div>
+      <div class="card" style="display:flex;align-items:center;gap:14px"><div style="width:64px;height:64px;border-radius:50%;background:#090B0A;display:grid;place-items:center;flex:none"><img src="assets/img/mark.png" alt="" style="width:40px"></div><div><b style="color:var(--ink)">AlterX</b><div class="muted small">@alterx · verified runs, daily</div></div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="misuse">
+    <div class="sh"><h2>Misuse</h2><p>The mark is already off-balance on purpose. Do not push it further.</p></div>
+    <div class="mis" id="mis"></div>
+  </div>
+</section>
+
+<!-- ================= COLOUR ================= -->
+<section class="page" id="p-colour" data-photo="colour-shadow">
+  <div class="hero lightimg"><img src="assets/photo/colour-shadow.jpg" alt="Shadow of a drinking glass with refracted light on a grey table">
+    <div class="top"><img src="assets/img/wordmark-ink.png" alt="AlterX"><span>Chapter 06</span></div>
+    <h1>Colour</h1><p class="cap">Neutrals carry the page. Mint is the light that made it through: it appears once, where the eye should land.</p></div>
+  <div class="sec" id="palette">
+    <div class="sh"><h2>Palette</h2><p>Ink and Soft white do most of the work. Mint is sampled from the X in the wordmark. Click any colour to copy it.</p></div>
+    <div class="pal" id="pal"></div>
+  </div>
+  <div class="sec" id="proportion">
+    <div class="sh"><h2>Proportion</h2><p>Roughly how much of each colour a typical screen or poster uses. Mint stays small; that is what keeps it meaning something.</p></div>
+    <div class="prop" id="prop"></div>
+  </div>
+  <div class="sec" id="tokens">
+    <div class="sh"><h2>Light and dark tokens</h2><p>Every component reads these names, never raw hex. The same instance works in both modes.</p></div>
+    <div class="card tscroll"><table class="t" id="tokT"><thead><tr><th>Token</th><th>Light</th><th>Dark</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="sec" id="contrast">
+    <div class="sh"><h2>Contrast</h2><p>WCAG 2.2 ratios, calculated live. Body text needs 4.5:1, large text and icons 3:1. Mint is never body text on a light surface; use Mint ink #006747.</p></div>
+    <div class="card tscroll"><table class="t" id="conT"><thead><tr><th>Text</th><th>Surface</th><th>Ratio</th><th>Body</th><th>Large</th></tr></thead><tbody></tbody></table></div>
+    <div class="card" style="margin-top:12px"><span class="lab">Functional status · not brand colours</span><div class="status" style="margin-top:12px"><span><i style="background:#1F9D6B"></i>Passed</span><span><i style="background:#D9A21B"></i>Warning</span><span><i style="background:#E5484D"></i>Failed</span><span><i style="background:#3E7BFA"></i>Running</span></div><p class="sample">Always pair status colour with a word. Never use status colours for decoration.</p></div>
+  </div>
+</section>
+
+<!-- ================= TYPE ================= -->
+<section class="page" id="p-type" data-photo="type-vase">
+  <div class="hero lightimg"><img src="assets/photo/type-vase.jpg" alt="Glass vase on a white table with a hand's shadow">
+    <div class="top"><img src="assets/img/wordmark-ink.png" alt="AlterX"><span>Chapter 07</span></div>
+    <h1>Type</h1><p class="cap">Chillax for what we say, Switzer for what we explain, Azeret Mono for what the machine recorded.</p></div>
+  <div class="sec" id="typefaces">
+    <div class="sh"><h2>Typefaces</h2><p>Chillax and Switzer are free from Fontshare; Azeret Mono is free from Google Fonts. Headlines track at −2% to −3.5%.</p></div>
+    <div class="tf"><div class="aa" style="font-family:var(--d)"><b>Aa</b><span class="small" style="color:#A5ADA8">Chillax · Medium 500 · display and headlines · tracking −2%</span></div>
+      <div class="card gl" style="font-family:var(--d)"><p>ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 · 41 s · 3/3 ✓</p><div class="row"><span class="pill">Light 300</span><span class="pill">Regular 400</span><span class="pill on">Medium 500</span><span class="pill">Semibold 600</span></div></div></div>
+    <div class="grid g2">
+      <div class="card"><span class="lab">Switzer · interface and body</span><p style="font:500 30px/1.15 var(--b);color:var(--ink);margin:14px 0 10px">Run 0082 passed every check in 41 seconds.</p><p class="muted small" style="margin:0">Regular 400 for body, Medium 500 for labels and buttons. Readable down to 12 px.</p></div>
+      <div class="card" style="background:#090B0A;color:#D9DDDA"><span class="lab" style="color:#A5ADA8">Azeret Mono · data and records</span><p style="font:400 22px/1.4 var(--m);color:#F5F6F3;margin:14px 0 10px">run --verify<br><span style="color:#35EFC0">build: passed</span> · 14:08:32</p><p class="small" style="margin:0;color:#A5ADA8">Run IDs, timestamps, code. Only for things a machine produced.</p></div>
+    </div>
+  </div>
+  <div class="sec" id="tester">
+    <div class="sh"><h2>Tester</h2><p>Type your own line and try the weights.</p></div>
+    <div class="tester">
+      <div class="row"><select id="tFace" aria-label="Typeface"><option value="Chillax">Chillax</option><option value="Switzer">Switzer</option><option value="Azeret Mono">Azeret Mono</option></select>
+        <select id="tW" aria-label="Weight"><option>300</option><option>400</option><option selected>500</option><option>600</option></select>
+        <input type="range" id="tSize" min="16" max="140" value="84" aria-label="Size" style="accent-color:var(--mintink)"><span class="mono muted" id="tSizeV">84 px</span></div>
+      <div class="out" id="tOut" contenteditable="true" spellcheck="false" style="font:500 84px/1.02 var(--d)">Every run, on the record.</div>
+    </div>
+  </div>
+  <div class="sec" id="scale">
+    <div class="sh"><h2>Scale</h2><p>Desktop and mobile sizes are fixed for each role. If a face is unavailable, note it; never substitute another.</p></div>
+    <div class="card tscroll"><table class="t" id="scT"><thead><tr><th>Role</th><th>Face</th><th>Desktop / mobile</th><th>Weight</th><th>Sample</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ================= IMAGERY ================= -->
+<section class="page" id="p-imagery" data-photo="imagery-marbles">
+  <div class="hero"><img src="assets/photo/imagery-marbles.jpg" alt="Glass marbles on black, each holding a point of light"><canvas class="fld" id="fldImg"></canvas>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Chapter 08</span></div>
+    <h1>Imagery</h1><p class="cap">Real light through real glass and water. Shot, never rendered. One subject, a dark room, nothing else.</p></div>
+  <div class="sec" id="principles">
+    <div class="sh"><h2>Principles</h2><p>Four checks before a photo goes into a layout.</p></div>
+    <div class="grid g4" id="princ"></div>
+  </div>
+  <div class="sec" id="grades">
+    <div class="sh"><h2>Photo grades</h2><p>Keep a photo natural, or grade it to Mist for light layouts, Ink for dark ones, Mint for campaigns only. Same photo, four ways.</p></div>
+    <div class="grades">
+      <figure><img src="assets/photo/grade-natural.jpg" alt="Curved glass, natural grade"><figcaption><span>Natural</span><span>editorial</span></figcaption></figure>
+      <figure><img src="assets/photo/grade-mist.jpg" alt="Curved glass, Mist grade"><figcaption><span>Mist</span><span>light UI</span></figcaption></figure>
+      <figure><img src="assets/photo/grade-ink.jpg" alt="Curved glass, Ink grade"><figcaption><span>Ink</span><span>dark UI</span></figcaption></figure>
+      <figure><img src="assets/photo/grade-mint.jpg" alt="Curved glass, Mint grade"><figcaption><span>Mint</span><span>campaign</span></figcaption></figure>
+    </div>
+  </div>
+  <div class="sec" id="field">
+    <div class="sh"><h2>Transmission field</h2><p>Our pattern. A photo is resampled into a grid of tiny AlterX stars; each star's size follows the light. Only the brightest light turns mint. Move over it: a lens pulls the light forward.</p></div>
+    <div class="flab">
+      <div class="fstage" id="fst"><img id="fImg" src="assets/photo/hero-ice.jpg" alt=""><div class="lay" id="fLay"></div><canvas id="fCan" aria-label="Transmission field generated from the selected photo"></canvas></div>
+      <div class="card ctl">
+        <span class="lab">Source photo</span><div class="thumbs" id="fT"></div>
+        <label>Density<output id="oCell">12 px</output><input type="range" id="sCell" min="6" max="26" value="12"></label>
+        <label>Mint threshold<output id="oMint">0.80</output><input type="range" id="sMint" min=".5" max="1" step=".01" value=".8"></label>
+        <label>Photo underneath<output id="oPh">0%</output><input type="range" id="sPh" min="0" max="1" step=".05" value="0"></label>
+        <div class="row"><button class="btn" id="fRe"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg>Replay build</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRODUCT ================= -->
+<section class="page" id="p-product" data-photo="product-edge">
+  <div class="hero"><img src="assets/photo/product-edge.jpg" alt="The bevelled edge of a sheet of glass lit from one side"><canvas class="fld" id="fldProd"></canvas>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Chapter 09</span></div>
+    <h1>Interface</h1><p class="cap">Say what is happening in one plain sentence, then show the evidence underneath. Ink on paper. Mint only when it is your turn.</p></div>
+
+  <div class="sec" id="speaks">
+    <div class="sh"><h2>How it speaks</h2><p>Every AlterX screen opens with a sentence a person could read aloud. The sentence is the interface; everything else is evidence for it.</p></div>
+    <div class="ix-rules">
+      <div><i class="num">01</i><b>Sentence first</b><p>Open with what is true right now: what is running, what it has cost and whether anyone is needed. No tiles, no charts above the fold.</p></div>
+      <div><i class="num">02</i><b>Every claim has evidence</b><p>Underlined words open the facts behind them: stages, costs, checks, the record. The proof is one tap away and never on another tab.</p></div>
+      <div><i class="num">03</i><b>Mint means your turn</b><p>One mint mark per screen, only when a decision is yours. If nothing needs you, nothing on the screen is mint.</p></div>
+      <div><i class="num">04</i><b>Words in Chillax, numbers in Switzer</b><p>Chillax carries the voice. Switzer sets every number, so money, scores and times line up in columns.</p></div>
+    </div>
+  </div>
+
+  <div class="sec" id="components">
+    <div class="sh"><h2>Components</h2><p>Few parts, used the same way everywhere. Nothing floats, blurs or glows: a hairline where an edge is needed, and paper everywhere else.</p></div>
+    <div class="ix-comp">
+      <div class="ix-c wide"><span class="lab">The sentence, part by part</span>
+        <p class="ix-anat">Run <i class="num">0042</i> is <span class="t">building</span>. It has spent <span class="t on"><i class="num">$0.91</i></span> of <i class="num">$5.00</i>. It needs you to approve <span class="t need">one package</span>.</p>
+        <ol class="ix-key"><li><b>Plain words</b><span>The sentence itself. Chillax Regular, set large.</span></li><li><b><span class="t">Term</span></b><span>Underlined. Tap to open the evidence below.</span></li><li><b><span class="t on">Open term</span></b><span>Heavier underline: its evidence is showing.</span></li><li><b><span class="t need">Your turn</span></b><span>Mint highlighter. Only one per screen.</span></li><li><b><i class="num">$0.91</i></b><span>Every number in Switzer, tabular.</span></li></ol>
+      </div>
+      <div class="ix-c"><span class="lab">Buttons</span>
+        <div class="ix-btns"><button class="sn-b ink">Start the run</button><button class="sn-b yes">Approve</button><button class="sn-b">Reject</button><button class="ix-link">See the record →</button></div>
+        <ol class="ix-key"><li><b>Ink</b><span>The one main action when nothing is waiting.</span></li><li><b>Mint</b><span>Approve, only when it is your turn.</span></li><li><b>Outline</b><span>Every other choice.</span></li><li><b>Link</b><span>Going deeper, never doing something.</span></li></ol>
+      </div>
+      <div class="ix-c"><span class="lab">Status · written as words</span>
+        <ol class="ix-st"><li class="done"><b>done</b><span>Finished and checked.</span></li><li class="run"><b>running</b><span>Working now. A thin line shows progress.</span><em><u></u></em></li><li class="wait"><b>waiting on you</b><span>The only status in mint.</span></li><li class="retry"><b>retrying</b><span>Below the pass mark, trying again.</span></li><li class="todo"><b>next</b><span>Queued, not started.</span></li><li class="skip"><b>skipped</b><span>Rejected or not needed.</span></li></ol>
+      </div>
+      <div class="ix-c"><span class="lab">Numbers</span>
+        <div class="ix-nums"><div><i class="num">$0.91</i><span>of <i class="num">$5.00</i> · money, always two decimals</span></div><div><i class="num">7/10</i><span>scores out of ten, pass mark <i class="num">6</i></span></div><div><i class="num">10:12:04</i><span>times to the second in the record</span></div><div><i class="num">#0042-118</i><span>record IDs, so every answer can be traced</span></div></div>
+      </div>
+      <div class="ix-c"><span class="lab">Lines</span>
+        <div class="ix-lines"><div><span>Progress</span><em><u style="width:55%"></u></em><i class="num">55%</i></div><div><span>Estimate and spend</span><em class="c"><u class="e" style="width:72%"></u><u style="width:64%"></u></em><i class="num">$0.76</i></div><div class="over"><span>Over estimate</span><em class="c"><u class="e" style="width:27%"></u><u style="width:37%"></u></em><i class="num">$0.41</i></div></div>
+        <p class="ix-note">Two pixels of ink for progress. An outline for what was estimated, a solid line for what was spent. Amber only when spend passes the estimate.</p>
+      </div>
+    </div>
+    <p class="sample">Product copy, run numbers and timings on this page are sample content.</p>
+  </div>
+
+  <div class="sec" id="screens">
+    <div class="sh"><h2>Example screens</h2><p>The same language across the product: the home screen, a plan, an approval on a phone, a failure, a finished run, the limits and a daily summary. Each one starts with a sentence.</p></div>
+    <div class="ix-screens">
+      <figure class="ix-scr"><div class="ix-win">
+        <div class="sn-meta"><span class="sn-id"><img src="assets/img/mark.png" alt="">AlterX</span><span>billing-service</span><span class="num">Tue 10:12</span></div>
+        <p class="ix-s">Good morning. You have <span class="t">three runs</span> going and <span class="t need">one needs you</span>.</p>
+        <ol class="ix-list"><li class="wait"><b>Run <i class="num">0042</i> is building</b><span><i class="num">$0.91</i> of <i class="num">$5.00</i></span><em>needs you</em></li><li><b>Run <i class="num">0043</i> is testing</b><span><i class="num">$0.33</i> of <i class="num">$2.00</i></span><em>running</em></li><li><b>Run <i class="num">0040</i> is verified</b><span><i class="num">$1.12</i> of <i class="num">$5.00</i></span><em>done</em></li></ol>
+      </div><figcaption><b>Home</b><span>Every run is one line of the same sentence. The one that needs you is the only mint on the screen.</span></figcaption></figure>
+
+      <figure class="ix-scr"><div class="ix-win">
+        <div class="sn-meta"><span class="sn-id"><img src="assets/img/mark.png" alt="">AlterX</span><span>New run · specs/billing.md</span><span class="num">10:01</span></div>
+        <p class="ix-s">This plan has <span class="t on"><i class="num">6</i> stages</span> and <span class="t"><i class="num">4</i> agents</span>. It should cost <span class="t"><i class="num">$0.84</i> to <i class="num">$1.40</i></span>, inside your <i class="num">$5.00</i> limit.</p>
+        <ol class="ix-list plain"><li><b>Spec review</b><span>verifier</span><i class="num">$0.05</i></li><li><b>Design</b><span>dev-1</span><i class="num">$0.30</i></li><li><b>Build</b><span>dev-1 · asks before installing</span><i class="num">$0.80</i></li><li><b>Test, review, deploy</b><span>dev-1, docs, deploy</span><i class="num">$0.75</i></li></ol>
+        <div class="ix-btns"><button class="sn-b ink">Start the run</button><button class="sn-b">Edit the plan</button></div>
+      </div><figcaption><b>Plan before the run</b><span>Cost is a range before anything runs. Nothing is mint, because nothing is waiting on you yet.</span></figcaption></figure>
+
+      <figure class="ix-scr phone"><div class="ix-ph"><div class="ix-notch"></div>
+        <div class="sn-meta"><span class="sn-id"><img src="assets/img/mark.png" alt="">AlterX</span><span class="num">10:12</span></div>
+        <p class="ix-s">Run <i class="num">0042</i> <span class="t need">needs you</span>.</p>
+        <p class="ix-q">dev-1 wants to install the package “decimal-tools”.</p>
+        <p class="ix-p">It adds one dependency and can be undone. Cost: none. Your answer is recorded as <i class="num">#0042-118</i>.</p>
+        <div class="ix-btns col"><button class="sn-b yes">Approve</button><button class="sn-b">Reject</button><button class="ix-link">Show the details →</button></div>
+        <p class="ix-lvl">Level <i class="num">2</i> · asks first</p>
+      </div><figcaption><b>Approval on a phone</b><span>The question in plain words, what it changes, what it costs, and where the answer goes.</span></figcaption></figure>
+
+      <figure class="ix-scr"><div class="ix-win">
+        <div class="sn-meta"><span class="sn-id"><img src="assets/img/mark.png" alt="">AlterX</span><span>Run 0041 · billing-service</span><span class="num">09:51</span></div>
+        <p class="ix-s">Run <i class="num">0041</i> <span class="t">stopped</span>. Lint failed after <span class="t on"><i class="num">3</i> tries</span>, so AlterX asked a person instead of guessing.</p>
+        <ol class="ix-list plain"><li class="retry"><b>Try <i class="num">1</i></b><span>core model · 2 errors</span><i class="num">4/10</i></li><li class="retry"><b>Try <i class="num">2</i></b><span>core model, self-heal · 1 error</span><i class="num">5/10</i></li><li class="retry"><b>Try <i class="num">3</i></b><span>stronger model · 1 error</span><i class="num">5/10</i></li></ol>
+        <div class="ix-btns"><button class="sn-b ink">Try a different model</button><button class="sn-b">See the record</button></div>
+      </div><figcaption><b>A failure</b><span>Said calmly and specifically: what stopped, why, and what was already tried. Amber marks the retries; no red alarm.</span></figcaption></figure>
+
+      <figure class="ix-scr dark"><div class="ix-win">
+        <div class="sn-meta"><span class="sn-id"><img src="assets/img/mark.png" alt="">AlterX</span><span>Run 0042 · billing-service</span><span class="num">10:14</span></div>
+        <p class="ix-s">Run <i class="num">0042</i> is <span class="t">verified</span>. It spent <span class="t"><i class="num">$1.60</i></span> of <i class="num">$5.00</i>, with <span class="t on"><i class="num">1</i> approval and <i class="num">1</i> retry</span>.</p>
+        <ol class="ix-list plain"><li><b>Approved by you</b><span>install decimal-tools</span><i class="num">10:12:04</i></li><li class="retry"><b>Retried</b><span>tests 12/14, other model</span><i class="num">10:13:10</i></li><li><b>Verified</b><span>all 6 stages passed</span><i class="num">10:14:32</i></li></ol>
+      </div><figcaption><b>Finished run, dark mode</b><span>The same sentence, now in the past tense. Dark mode swaps paper for ink and changes nothing else.</span></figcaption></figure>
+
+      <figure class="ix-scr"><div class="ix-win">
+        <div class="sn-meta"><span class="sn-id"><img src="assets/img/mark.png" alt="">AlterX</span><span>Limits · billing-service</span><span class="num"></span></div>
+        <p class="ix-s">Runs here stop at <span class="t on"><i class="num">$5.00</i></span>, ask before anything at <span class="t">Level <i class="num">2</i></span> or above, and try <span class="t"><i class="num">3</i> times</span> before asking a person.</p>
+        <div class="ix-edit"><span>Stop runs at</span><div class="ix-opts"><button><i class="num">$2.00</i></button><button class="on"><i class="num">$5.00</i></button><button><i class="num">$10.00</i></button><button>No limit</button></div></div>
+        <div class="ix-btns"><button class="sn-b ink">Save the limits</button></div>
+      </div><figcaption><b>Limits, as a sentence</b><span>Settings are written as the rule they create. Tap an underlined value to change it.</span></figcaption></figure>
+
+      <figure class="ix-scr"><div class="ix-win">
+        <div class="sn-meta"><span class="sn-id"><img src="assets/img/mark.png" alt="">AlterX</span><span>Daily summary · email</span><span class="num">Wed 08:00</span></div>
+        <p class="ix-s">Yesterday AlterX finished <span class="t"><i class="num">12</i> runs</span> for <span class="t"><i class="num">$6.40</i></span>. <i class="num">2</i> needed you, and you answered both within <i class="num">4</i> minutes.</p>
+        <ol class="ix-list plain"><li><b>billing-service</b><span><i class="num">5</i> runs · all verified</span><i class="num">$2.10</i></li><li><b>web-app</b><span><i class="num">4</i> runs · <i class="num">1</i> retry</span><i class="num">$3.02</i></li><li><b>docs</b><span><i class="num">3</i> runs · all verified</span><i class="num">$1.28</i></li></ol>
+        <div class="ix-btns"><button class="ix-link">Open yesterday’s record →</button></div>
+      </div><figcaption><b>Daily summary</b><span>The same sentence works in an email. What happened, what it cost, and how quickly people answered.</span></figcaption></figure>
+    </div>
+  </div>
+
+  <div class="sec" id="record">
+    <div class="sh"><h2>Run record</h2><p>The signature component. One sentence for the outcome, then each stage, then the spend. Every approval and retry points back to a line in it. The same record in light and dark.</p></div>
+    <div class="grid g2 ix-recs">
+      <div class="ix-rec"><div class="sn-meta"><span>Run <i class="num">0042</i></span><span></span><span class="num">10:14:32</span></div><p class="ix-s sm">Verified, with <i class="num">1</i> approval and <i class="num">1</i> retry.</p><div class="ix-ck"><span>spec</span><span>design</span><span>build</span><span>test</span><span>review</span><span>deploy</span></div><div class="ix-sp"><span>Spend</span><i class="num">$1.60</i><span>of <i class="num">$5.00</i></span></div></div>
+      <div class="ix-rec dark"><div class="sn-meta"><span>Run <i class="num">0041</i></span><span></span><span class="num">09:51:07</span></div><p class="ix-s sm">Stopped. Lint failed after <i class="num">3</i> tries.</p><div class="ix-ck"><span>spec</span><span>design</span><span class="f">build</span><span class="n">test</span><span class="n">review</span><span class="n">deploy</span></div><div class="ix-sp"><span>Spend</span><i class="num">$0.88</i><span>of <i class="num">$5.00</i></span></div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="surfaces">
+    <div class="sh"><h2>Surfaces</h2><p>Three surfaces, and nothing in between. No frosted glass, no drop shadows, no gradients: the photography carries the glass, the product stays plain.</p></div>
+    <div class="ix-surf">
+      <div class="paper"><b>Paper</b><span>Every screen in light mode. White on a warm grey page, a hairline where an edge is needed.</span><i class="num">#FFFFFF on #F2F2EE</i></div>
+      <div class="ink"><b>Ink</b><span>Dark mode and the command line. Same type, same rules, inverted.</span><i class="num">#090B0A</i></div>
+      <div class="hl"><b><span class="t need">Highlight</span></b><span>A mint highlighter stroke for the one thing that is your turn. Never a fill, never a background.</span><i class="num">#35EFC0</i></div>
+    </div>
+    <div class="ix-not"><span class="lab">Not in the product</span><ul><li>Frosted or blurred glass panels</li><li>Coloured dots for status</li><li>Drop shadows and glows</li><li>Mono type for words</li><li>More than one mint thing on a screen</li></ul></div>
+  </div>
+</section>
+
+<!-- ================= APP KIT ================= -->
+<section class="page" id="p-appkit" data-photo="appkit">
+  <div class="hero ak-hero">
+    <div class="ak-hgrid" aria-hidden="true"></div>
+    <div class="ak-parade" id="akParade" aria-label="The ten AlterX bots"></div>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Chapter 10</span></div>
+    <h1>App kit</h1><p class="cap">The AlterX app, part by part: every button, every effect and every bot, and the rules for using them. Pixel letters for names, Chillax for everything you read, and mint only when something is done or it is your turn.</p></div>
+
+  <!-- what the app is -->
+  <div class="sec" id="akwhat">
+    <div class="sh"><h2>A control room that plays like a game.</h2><p>The app is where people ask for work, watch agents do it and answer when they are needed. It borrows the language of old arcade games because games are very good at one thing: showing you, at a glance, what is happening and what you should do next. <a class="ak-open" href="https://claude.ai/artifact/8oCHXn7qkdR51Gru9CG2YQ" target="_blank" rel="noopener">Open the app ↗</a></p></div>
+    <div class="ak-rules">
+      <div><i class="num">01</i><b>Pixel for names, Chillax for reading</b><p>Titles, labels, tags, numbers in stats and keycaps are set in Silkscreen, a pixel font, always in capitals. Anything a person reads as a sentence (descriptions, chat, approvals, the record) is Chillax. Never set a paragraph in pixels.</p></div>
+      <div><i class="num">02</i><b>Mint means done or your turn</b><p>Mint #35EFC0 marks a finished stage, the button you should press, and anything waiting for you. White marks work in progress. Red marks something that removes or stops. Every other colour belongs to an agent.</p></div>
+      <div><i class="num">03</i><b>Everything is a block</b><p>Edges are a 2px line. Shadows are hard and drop straight down. Motion moves in steps, like pixels, never in smooth curves. No blur, no gradients, no glass, no glow except a bot's eyes.</p></div>
+      <div><i class="num">04</i><b>Everything is on the record</b><p>Every approval, rejection, stop and delete writes a line to the record. Deleting can be undone for six seconds. Only one action in the whole app cannot be undone, and you have to hold the button to do it.</p></div>
+    </div>
+    <div class="ak-board ak-screen">
+      <div class="ak-shot">
+        <div class="ak-side"><b class="ak-px">AlterX</b><span class="xb mint sm">New request <span class="xk">N</span></span><i class="on">Home</i><i>Runs <em>1</em></i><i>Agents</i><i>Workflows</i><i>Scoreboard</i><i>Settings</i><i>Guide</i></div>
+        <div class="ak-main">
+          <p class="ak-px ak-h">Good evening. You have two runs going and one needs you.</p>
+          <div class="ak-gate"><span class="ak-px ak-lab">Gate · level 2 · run 0042</span><p>dev-1 wants to install the package “decimal-tools”.</p><div class="ak-row"><span class="xb mint">Approve <span class="xk">A</span></span><span class="xb">Reject <span class="xk">B</span></span></div></div>
+        </div>
+      </div>
+      <ol class="ak-callouts">
+        <li><b>Sidebar</b>Panels are #1F1F1F on the #191919 page, split by a #303030 line. The current page is a solid mint block.</li>
+        <li><b>The sentence</b>Every screen opens with one true sentence in pixel capitals: what is running and whether you are needed.</li>
+        <li><b>A gate</b>When an agent needs permission, the card gets a mint border and two buttons: Approve (mint) and Reject (grey). Each button shows its key.</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- buttons -->
+  <div class="sec" id="akbuttons">
+    <div class="sh"><h2>Buttons</h2><p>Six kinds of button, one job each. Press any of them here: they behave exactly as they do in the app, including the drop when you press.</p></div>
+    <div class="ak-board">
+      <div class="ak-bgrid">
+        <div class="ak-spec"><div class="ak-stage"><button class="xb mint">New request <span class="xk">N</span></button></div><b>Primary</b><p>Mint fill, dark text. The one thing to do next on this screen: New request, Start, Send. <strong>Only one per screen.</strong></p></div>
+        <div class="ak-spec"><div class="ak-stage"><button class="xb mint">Approve <span class="xk">A</span></button></div><b>Approve</b><p>The primary button on a gate. Always on the left, always with its key. Approving lets the agent go on and is written to the record.</p></div>
+        <div class="ak-spec"><div class="ak-stage"><button class="xb">Reject <span class="xk">B</span></button></div><b>Secondary</b><p>Grey #252525 with a #4A4A4A edge. Every other choice: Reject, Edit, Change the plan, Chat about it. Reject is grey, not red: it does not remove anything, the run carries on without that change.</p></div>
+        <div class="ak-spec"><div class="ak-stage"><button class="xb ink">Run it</button></div><b>Ink</b><p>White fill. For going somewhere or starting a saved thing: Run it, Open the run map. Use it when there is already a mint button nearby.</p></div>
+        <div class="ak-spec"><div class="ak-stage"><button class="xb red">Stop the run</button></div><b>Danger</b><p>Red #FF7A6B outline and text; fills red when you point at it. Only for actions that stop or remove: Stop the run, Delete run, Delete workflow.</p></div>
+        <div class="ak-spec"><div class="ak-stage"><button class="xb red hold" data-hold><span class="fill"></span><span class="lbl">Hold to reset</span></button></div><b>Hold to confirm</b><p>The one button that cannot be undone. Press and hold for 1.2 seconds; red fills it left to right in 12 steps. Let go early and nothing happens. Try it.</p></div>
+      </div>
+      <div class="ak-sub">
+        <span class="ak-px ak-lab">Smaller parts</span>
+        <div class="ak-parts">
+          <div><div class="ak-stage"><button class="xb sm">Edit</button><button class="xb sm ink">Run it</button></div><b>Small</b><p>32px tall, 13.5px text. Inside cards and lists.</p></div>
+          <div><div class="ak-stage"><button class="xb sm red icon" aria-label="Delete"><svg viewBox="0 0 7 7" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="currentColor"/><rect x="3" y="0" width="1" height="1" fill="currentColor"/><rect x="4" y="0" width="1" height="1" fill="currentColor"/><rect x="0" y="1" width="1" height="1" fill="currentColor"/><rect x="1" y="1" width="1" height="1" fill="currentColor"/><rect x="2" y="1" width="1" height="1" fill="currentColor"/><rect x="3" y="1" width="1" height="1" fill="currentColor"/><rect x="4" y="1" width="1" height="1" fill="currentColor"/><rect x="5" y="1" width="1" height="1" fill="currentColor"/><rect x="6" y="1" width="1" height="1" fill="currentColor"/><rect x="1" y="2" width="1" height="1" fill="currentColor"/><rect x="2" y="2" width="1" height="1" fill="currentColor"/><rect x="3" y="2" width="1" height="1" fill="currentColor"/><rect x="4" y="2" width="1" height="1" fill="currentColor"/><rect x="5" y="2" width="1" height="1" fill="currentColor"/><rect x="1" y="3" width="1" height="1" fill="currentColor"/><rect x="3" y="3" width="1" height="1" fill="currentColor"/><rect x="5" y="3" width="1" height="1" fill="currentColor"/><rect x="1" y="4" width="1" height="1" fill="currentColor"/><rect x="3" y="4" width="1" height="1" fill="currentColor"/><rect x="5" y="4" width="1" height="1" fill="currentColor"/><rect x="1" y="5" width="1" height="1" fill="currentColor"/><rect x="3" y="5" width="1" height="1" fill="currentColor"/><rect x="5" y="5" width="1" height="1" fill="currentColor"/><rect x="1" y="6" width="1" height="1" fill="currentColor"/><rect x="2" y="6" width="1" height="1" fill="currentColor"/><rect x="3" y="6" width="1" height="1" fill="currentColor"/><rect x="4" y="6" width="1" height="1" fill="currentColor"/><rect x="5" y="6" width="1" height="1" fill="currentColor"/></svg></button><button class="xdel" aria-label="Delete"><svg viewBox="0 0 7 7" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="currentColor"/><rect x="3" y="0" width="1" height="1" fill="currentColor"/><rect x="4" y="0" width="1" height="1" fill="currentColor"/><rect x="0" y="1" width="1" height="1" fill="currentColor"/><rect x="1" y="1" width="1" height="1" fill="currentColor"/><rect x="2" y="1" width="1" height="1" fill="currentColor"/><rect x="3" y="1" width="1" height="1" fill="currentColor"/><rect x="4" y="1" width="1" height="1" fill="currentColor"/><rect x="5" y="1" width="1" height="1" fill="currentColor"/><rect x="6" y="1" width="1" height="1" fill="currentColor"/><rect x="1" y="2" width="1" height="1" fill="currentColor"/><rect x="2" y="2" width="1" height="1" fill="currentColor"/><rect x="3" y="2" width="1" height="1" fill="currentColor"/><rect x="4" y="2" width="1" height="1" fill="currentColor"/><rect x="5" y="2" width="1" height="1" fill="currentColor"/><rect x="1" y="3" width="1" height="1" fill="currentColor"/><rect x="3" y="3" width="1" height="1" fill="currentColor"/><rect x="5" y="3" width="1" height="1" fill="currentColor"/><rect x="1" y="4" width="1" height="1" fill="currentColor"/><rect x="3" y="4" width="1" height="1" fill="currentColor"/><rect x="5" y="4" width="1" height="1" fill="currentColor"/><rect x="1" y="5" width="1" height="1" fill="currentColor"/><rect x="3" y="5" width="1" height="1" fill="currentColor"/><rect x="5" y="5" width="1" height="1" fill="currentColor"/><rect x="1" y="6" width="1" height="1" fill="currentColor"/><rect x="2" y="6" width="1" height="1" fill="currentColor"/><rect x="3" y="6" width="1" height="1" fill="currentColor"/><rect x="4" y="6" width="1" height="1" fill="currentColor"/><rect x="5" y="6" width="1" height="1" fill="currentColor"/></svg></button></div><b>Icon only</b><p>Only the trash can goes without a word, and it always has a tooltip and a spoken label.</p></div>
+          <div><div class="ak-stage"><a class="xlink" href="#akbuttons">Open the run map</a></div><b>Link</b><p>Underlined text for a quiet way out of a card: Open the level, All runs.</p></div>
+          <div><div class="ak-stage"><span class="xk lg">Ctrl</span><span class="xk lg">K</span><span class="xk lg">A</span></div><b>Keycap</b><p>Pixel letters on a key with a thicker bottom edge. Every shortcut is shown on the button it presses.</p></div>
+          <div><div class="ak-stage"><button class="xchip">Why did run 0041 stop?</button></div><b>Chip</b><p>A ready-made request. One tap starts a chat with it.</p></div>
+          <div><div class="ak-stage"><span class="xopts"><button class="xopt on">core</button><button class="xopt">strong</button></span></div><b>Options</b><p>Pick one of a few. The chosen one gets a mint edge and a mint tint.</p></div>
+          <div><div class="ak-stage"><button class="xtg on" aria-label="Switch" data-tgl></button><button class="xtg" aria-label="Switch" data-tgl></button></div><b>Switch</b><p>On is mint with the knob on the right. It moves in three steps.</p></div>
+          <div><div class="ak-stage"><span class="xfsel"><b class="on">Auto</b><b>Hotfix</b><b>Docs</b></span></div><b>Picker</b><p>Tiny pixel tabs under the request box for choosing a workflow.</p></div>
+        </div>
+      </div>
+      <div class="ak-sub">
+        <span class="ak-px ak-lab">Every state</span>
+        <div class="ak-states">
+          <div><div class="ak-stage"><span class="xb mint">Approve</span></div><b>Rest</b><p>2px edge, hard 4px shadow straight down.</p></div>
+          <div><div class="ak-stage"><span class="xb mint st-hover">Approve</span></div><b>Pointing</b><p>12% brighter. Danger buttons fill red instead.</p></div>
+          <div><div class="ak-stage"><span class="xb mint st-press">Approve</span></div><b>Pressed</b><p>Drops 4px and the shadow disappears, like a real key going down.</p></div>
+          <div><div class="ak-stage"><span class="xb mint st-focus">Approve</span></div><b>Keyboard focus</b><p>A 2px mint outline, 2px away from the edge.</p></div>
+          <div><div class="ak-stage"><span class="xb mint st-off">Approve</span></div><b>Not available</b><p>35% strength and cannot be pressed. Say why nearby.</p></div>
+        </div>
+      </div>
+      <div class="ak-sub ak-anat">
+        <div class="ak-stage big"><span class="xb mint big">Approve <span class="xk">A</span></span>
+          <i class="m m1">18px</i><i class="m m2">10px</i><i class="m m3">2px edge</i><i class="m m4">4px shadow</i><i class="m m5">8px gap</i></div>
+        <table class="ak-table"><tbody>
+          <tr><td>Label</td><td>Chillax Medium 14.5px. A verb and a thing: “Delete run”, never “OK” or “Yes”.</td></tr>
+          <tr><td>Padding</td><td>10px top and bottom, 18px left and right. Small: 6px and 12px.</td></tr>
+          <tr><td>Edge and corner</td><td>2px line, 9px corner in Arcade. Each template changes only the corner and shadow (see Templates).</td></tr>
+          <tr><td>Shadow</td><td>0 4px 0 #0C0C0C. Hard, no blur.</td></tr>
+          <tr><td>Keycap</td><td>Silkscreen 10px, 20px square, 4px bottom edge, 70% strength inside a button.</td></tr>
+          <tr><td>Height</td><td>42px regular, 32px small, 30px icon. On a phone, nothing you tap is smaller than 30px.</td></tr>
+        </tbody></table>
+      </div>
+      <div class="ak-dodont">
+        <div class="do"><b>Do</b><ul><li>Name the result: “Delete run”, “Start the run”, “Hold to reset”.</li><li>Put the key on the button when there is one.</li><li>Keep Approve on the left and Reject on the right, everywhere.</li><li>Use one mint button per screen.</li></ul></div>
+        <div class="dont"><b>Don’t</b><ul><li>Put two mint buttons side by side.</li><li>Use red for anything that does not stop or remove.</li><li>Ask “Are you sure?” in a pop-up. Use Undo or Hold instead.</li><li>Use an icon without a word, except the trash can.</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- delete -->
+  <div class="sec" id="akdelete">
+    <div class="sh"><h2>Delete and danger</h2><p>The app never asks “Are you sure?”. It acts straight away and lets you take it back. How much protection an action gets depends on how much would be lost.</p></div>
+    <div class="ak-levels">
+      <div class="ak-lv"><i class="num">1</i><b>Undo</b><p>Delete a chat, a run that has finished or stopped, or a workflow. The row folds away in 260ms and a toast says what went, with <em>Undo</em> and a mint bar that empties over six seconds. Press Undo and it comes back exactly where it was.</p></div>
+      <div class="ak-lv"><i class="num">2</i><b>Stop</b><p>Stop the run ends a run at once. The card shakes, the record says “You stopped the run”, and nothing else happens. A stopped run cannot carry on, but you can retry it or delete it.</p></div>
+      <div class="ak-lv"><i class="num">3</i><b>Hold</b><p>Reset everything puts settings, team and workflows back to the start. It cannot be undone, so you hold it for 1.2 seconds. Let go early: the button shakes and says “Keep holding to confirm”.</p></div>
+    </div>
+    <div class="ak-board ak-deldemo">
+      <div class="ak-dhead"><span class="ak-px ak-lab">Try it · runs</span><button class="xlink" id="akDelReset">Put them all back</button></div>
+      <div class="ak-dlist" id="akDelList"></div>
+      <div class="ak-dnote"><span class="ak-px ak-lab">The rules the app follows</span>
+        <ul><li><b>Running runs have no trash can.</b> Stop the run first; trying to delete it says “Stop the run before you delete it”.</li>
+          <li><b>The last workflow cannot be deleted.</b> The card shakes and says “Keep at least one workflow”.</li>
+          <li><b>The trash can appears when you point at a row.</b> On touch screens it is always there at 70% strength.</li>
+          <li><b>Deleting the chat you are in</b> takes you Home; Undo brings the chat back and opens it again.</li>
+          <li><b>Every delete plays three falling notes</b>; Undo plays the rising “yes” notes.</li></ul></div>
+      <div class="ak-toast" id="akToast"><span></span><button>Undo</button><i></i></div>
+    </div>
+  </div>
+
+  <!-- effects -->
+  <div class="sec" id="akeffects">
+    <div class="sh"><h2>Effects and motion</h2><p>Things move the way pixels move: in a few hard steps, never a smooth glide. Every effect answers something you did or something that happened. Press Play on any of them.</p></div>
+    <div class="ak-board">
+      <div class="ak-fx" id="akFx"></div>
+      <div class="ak-sub">
+        <span class="ak-px ak-lab">Timing</span>
+        <table class="ak-table ak-time"><thead><tr><th>Name</th><th>Time</th><th>Used for</th></tr></thead><tbody>
+          <tr><td>Tick</td><td>120ms · 2 steps</td><td>Trash can appearing, switches, hover</td></tr>
+          <tr><td>Frame</td><td>230ms</td><td>One frame of a bot’s animation</td></tr>
+          <tr><td>Fold</td><td>260ms · 4 steps</td><td>A deleted row leaving</td></tr>
+          <tr><td>Shake</td><td>400ms · 6 steps</td><td>Reject, stop, something refused</td></tr>
+          <tr><td>Walk</td><td>450ms · 6 steps</td><td>The bot moving to the next stage</td></tr>
+          <tr><td>Burst</td><td>700ms · 7 steps</td><td>Approve, a run finishing, adding an agent</td></tr>
+          <tr><td>Beat</td><td>650ms</td><td>How often runs move forward</td></tr>
+          <tr><td>Hold</td><td>1200ms · 12 steps</td><td>Hold to confirm</td></tr>
+          <tr><td>Undo</td><td>6000ms · smooth</td><td>The undo bar. The only smooth motion in the app, because it is a clock.</td></tr>
+        </tbody></table>
+        <p class="ak-note">Turn on <b>Reduce motion</b> in the app’s settings, or in your device’s settings, and every effect here switches off: no bursts, no shakes, no bot animation. Nothing important is ever shown only by movement: the words and colours carry the same message.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- bots -->
+  <div class="sec" id="akbots">
+    <div class="sh"><h2>Pixel bots</h2><p>Every agent is a character, drawn by hand on a 16 by 16 grid. You can tell them apart by shape alone, and their eyes tell you what they are doing.</p></div>
+    <div class="ak-board">
+      <div class="ak-moods" id="akMoods" role="group" aria-label="Show the bots in a mood"></div>
+      <div class="ak-bots" id="akBots"></div>
+    </div>
+    <div class="ak-board ak-build">
+      <div><span class="ak-px ak-lab">How a bot is drawn</span><canvas id="akGrid" width="352" height="352" aria-label="dev-1 drawn on its 16 by 16 grid"></canvas><small id="akGridCap">dev-1 on its grid. The dashed line is the mirror.</small></div>
+      <div class="ak-steps">
+        <div><i class="num">1</i><b>16 by 16, drawn half and mirrored</b><p>Draw the left 8 columns, then mirror them. Every bot is perfectly symmetric, which makes it read as a face from across the room.</p></div>
+        <div><i class="num">2</i><b>Nine colours, no more</b><p>Outline #121212 · body colour · highlight (body + 38% white) · shade (body + 32% black) · visor #0D1714 · metal #C9C9C6 · grey #5E5E5A · paper #F4F4F2 · glow #35EFC0.</p><div class="ak-pal" id="akPal"></div></div>
+        <div><i class="num">3</i><b>Eyes carry the mood</b><p>Bots with a visor have glowing mint eyes. Bots with a face have dark eyes with a white shine. Working: eyes turn white and look side to side. Needs you: a mint “!” flashes. Done: eyes become happy arcs and sparkles appear. Stopped: eyes turn grey and droop.</p></div>
+        <div><i class="num">4</i><b>Each bot has its own loop</b><p>Four detail frames, repeated, at 230ms a frame; the twelfth frame is a blink. Each bot on screen starts at a random frame, so they never move in sync. That small difference is what makes them feel alive.</p></div>
+        <div><i class="num">5</i><b>Always crisp</b><p>Shown only at whole sizes (16, 32, 48, 64, 80px…) with smoothing off. Never blurred, rotated, outlined again or given a drop shadow.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- templates -->
+  <div class="sec" id="aktemplates">
+    <div class="sh"><h2>Templates</h2><p>The same app in four moods, from a full game to a plain work tool. Colours never change between them. Only the fonts, shapes and words do.</p></div>
+    <div class="ak-board ak-tpls" id="akTpls"></div>
+    <div class="ak-board ak-twrap"><table class="ak-table ak-tcmp"><thead><tr><th></th><th>Arcade</th><th>Studio</th><th>Clay</th><th>Workspace</th></tr></thead><tbody>
+      <tr><td>Headings</td><td>Silkscreen capitals</td><td>Silkscreen capitals, a little smaller</td><td>Chillax Semibold</td><td>Chillax Medium</td></tr>
+      <tr><td>Edges</td><td>2px, hard 4–6px shadow</td><td>1.5px, flat</td><td>1px, soft deep shadow</td><td>1px, flat</td></tr>
+      <tr><td>Corners</td><td>9–12px</td><td>10–14px</td><td>Pill buttons, 20–26px panels</td><td>6–8px</td></tr>
+      <tr><td>Words</td><td>Level, gate, clear, score</td><td>Run, approval, done, saved</td><td>Run, approval, done, saved</td><td>Run, approval, done, saved</td></tr>
+      <tr><td>Agents</td><td>Animated bots</td><td>Animated bots</td><td>Animated bots</td><td>Initials in a coloured circle</td></tr>
+      <tr><td>Extras</td><td>Walking bot, coins, scores, badges, intro, sound on</td><td>None of those, sound off</td><td>None of those, sound off</td><td>None of those, sound off</td></tr>
+    </tbody></table></div>
+  </div>
+
+  <!-- tokens and sound -->
+  <div class="sec" id="aktokens">
+    <div class="sh"><h2>Tokens and sound</h2><p>The exact values the app is built from. Click a colour to copy it. Press a sound to hear it.</p></div>
+    <div class="ak-board">
+      <span class="ak-px ak-lab">Colour</span>
+      <div class="ak-sw" id="akSw"></div>
+      <div class="ak-sub"><span class="ak-px ak-lab">Type</span>
+        <div class="ak-type">
+          <div><span class="ak-px" style="font-size:34px;color:#F4F4F2">Scoreboard</span><b>Silkscreen 400</b><p>Headings 22–44px, labels 10–11px with 6% spacing, numbers in stats 26–40px. Always capitals.</p></div>
+          <div><span style="font:500 26px/1.2 Chillax;color:#F4F4F2">dev-1 wants to install a package.</span><b>Chillax 400 · 500 · 600</b><p>Body 15.5px with 1.55 line height. Buttons 14.5px Medium. Gate questions 18–20px Medium.</p></div>
+        </div></div>
+      <div class="ak-sub"><span class="ak-px ak-lab">Sound</span><p class="ak-note" style="margin-top:6px">Square-wave notes, like an old console. They only play after your first click, and M turns them off.</p>
+        <div class="ak-snd" id="akSnd"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VOICE ================= -->
+<section class="page" id="p-voice" data-photo="voice-face">
+  <div class="hero"><img src="assets/photo/voice-face.jpg" alt="A face seen through a glass of water, bent by the water"><canvas class="fld" id="fldVoice"></canvas>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Chapter 11</span></div>
+    <h1>Voice</h1><p class="cap">A voice that reads like a good log line. Say what happened, then what the person can do next. Numbers over adjectives.</p></div>
+  <div class="sec" id="keylines">
+    <div class="sh"><h2>Key lines</h2><p>The lines that appear most often. Use them as written.</p></div>
+    <div class="keyl">
+      <div><span>Promise</span><p>From intent to verified execution.</p></div>
+      <div><span>Tagline</span><p>Every run, on the record.</p></div>
+      <div><span>Plan ready</span><p>Plan ready: 7 tasks, 3 agents. Review before running.</p></div>
+      <div><span>Approval</span><p>Agent needs write access to /etc/hosts. Allow once, allow always, or deny?</p></div>
+      <div><span>Empty state</span><p>No runs yet. Write a spec and AlterX will plan it.</p></div>
+    </div>
+    <p class="sample">Sample lines, written for this guide. Replace with approved copy.</p>
+  </div>
+  <div class="sec" id="saythis">
+    <div class="sh"><h2>Say this, not that</h2><p>Four rules keep us sounding like a colleague, not a vendor. No emoji, no exclamation marks, and no claims that the machine is “thinking”.</p></div>
+    <div class="grid g2 say" id="say"></div>
+  </div>
+  <div class="sec" id="words">
+    <div class="sh"><h2>Our words</h2><p>Words we use, and the ones we leave out.</p></div>
+    <div class="words" id="wds"></div>
+  </div>
+</section>
+
+<!-- ================= APPLICATIONS ================= -->
+<section class="page" id="p-apps" data-photo="apps-tower">
+  <div class="hero"><img src="assets/photo/apps-tower.jpg" alt="An office tower at night with a few lit floors"><canvas class="fld" id="fldApps"></canvas>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Chapter 12</span></div>
+    <h1>Applications</h1><p class="cap">Large type, real photography, generous dark. The brand at street level, in the feed and on paper.</p></div>
+  <div class="sec" id="ooh">
+    <div class="sh"><h2>Out of home</h2><p>On the street the photo and the line do the talking. The mark sits small, or alone.</p></div>
+    <div class="ooh">
+      <figure class="mock" style="margin:0"><img src="assets/photo/ooh-ivy.jpg" alt="Two poster frames set into an ivy-covered wall">
+        <div class="poster" style="left:22.6%;top:27.9%;width:14.9%;height:22.9%"><img class="ph" src="assets/photo/hero-ice.jpg" alt=""><div class="in"><img class="wm" src="assets/img/wordmark.png" alt=""><div><h4>Ship what you checked.</h4></div></div></div>
+        <div class="poster lt" style="left:65.3%;top:27.7%;width:15.9%;height:23.6%"><div class="in"><span style="font:500 4.6cqw var(--m)">RUN / 0042</span><img class="mk" src="assets/img/mark.png" alt="" style="filter:brightness(.55) saturate(1.4)"><p>Planned, approved, verified.<br>Every run, on the record.</p></div></div>
+        <figcaption>Poster pair · 4 sheet</figcaption></figure>
+      <figure class="mock" style="margin:0"><img src="assets/photo/ooh-billboard.jpg" alt="A blank square billboard above a terrace">
+        <div class="poster" style="left:30.6%;top:17.6%;width:36.9%;height:40.8%"><img class="ph" src="assets/photo/dl-wave.jpg" alt=""><div class="in"><img class="wm" src="assets/img/wordmark.png" alt=""><div><h4 style="font-size:11cqw">One spec.<br>Six stages.<br>One record.</h4></div></div></div>
+        <figcaption>Billboard · 1:1</figcaption></figure>
+    </div>
+  </div>
+  <div class="sec" id="social">
+    <div class="sh"><h2>Social</h2><p>4:5 posts. One photo, one line, the wordmark small. The field can carry a post on its own.</p></div>
+    <div class="social">
+      <div class="post"><img src="assets/photo/voice-face.jpg" alt=""><div class="in"><img class="wm" src="assets/img/wordmark.png" alt=""><div><h4>Direction, not coordination.</h4></div></div></div>
+      <div class="post"><canvas id="postField"></canvas><div class="in"><img class="wm" src="assets/img/wordmark.png" alt=""><div><p style="font-family:var(--m);color:#35EFC0">RUN / 0042 · VERIFIED</p><h4>Cost shown before the run, not after.</h4></div></div></div>
+      <div class="post lt"><img src="assets/photo/logo-cube.jpg" alt=""><div class="in"><img class="wm inkimg" src="assets/img/wordmark.png" alt=""><div><h4>Intent in. Proof out.</h4></div></div></div>
+    </div>
+  </div>
+  <div class="sec" id="reel">
+    <div class="sh"><h2>Brand reel</h2><p>24 seconds, 9:16, made for Reels and Shorts. The whole book in seven scenes, silent by design so it can carry any track.</p></div>
+    <div class="reel"><video src="assets/AlterX-brand-reel.mp4" poster="assets/img/reel-poster.jpg" controls muted playsinline loop preload="none"></video>
+      <div class="card"><span class="lab">Shot list</span><table class="spec" style="margin-top:10px" id="shots"></table></div></div>
+  </div>
+  <div class="sec" id="stationery">
+    <div class="sh"><h2>Cards and signature</h2><p>Front on photography, back on Soft white. The email signature is text and the 24 px mark, nothing else.</p></div>
+    <div class="stat"><div class="bc f"><img class="ph" src="assets/photo/sea.jpg" alt=""><img src="assets/img/lockup.png" alt="" style="width:46%"><span class="mono" style="color:#A5ADA8">alterx.dev</span></div>
+      <div class="bc b"><div><b>Your name</b><br><span>Role · AlterX</span></div><div class="mono" style="color:#58635D">name@alterx.dev<br>+00 000 000 000</div></div></div>
+    <div class="sig" style="margin-top:12px"><img src="assets/img/mark.png" alt=""><div><b>Your name</b> · Role, AlterX<br><span class="muted">alterx.dev · name@alterx.dev</span></div></div>
+    <p class="sample">Names, roles and addresses are placeholders.</p>
+  </div>
+</section>
+
+<!-- ================= ROADMAP ================= -->
+<section class="page" id="p-roadmap" data-photo="grade-mint">
+  <div class="hero"><img src="assets/photo/grade-mint.jpg" alt="Curved glass graded in mint"><canvas class="fld" id="fldRoad"></canvas>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Chapter 13</span></div>
+    <h1>Roadmap</h1><p class="cap">Order comes from dependencies, not from a calendar. Four phases, each one gated by a decision, and a short list of what to do first.</p></div>
+
+  <div class="sec" id="phases">
+    <div class="sh"><h2>Four phases, gated by decisions</h2><p>The next phase does not start until the one before has an answer. No dates are committed.</p></div>
+    <div class="phases" id="phasesG"></div>
+  </div>
+
+  <div class="sec" id="mvp">
+    <div class="quote dark"><span class="lab">The smallest useful promise</span>
+      <blockquote>One person, one spec, one run on the command line, with a plan beforehand and a record afterwards.</blockquote></div>
+    <div class="flow seq" id="p0"></div>
+    <div class="grid g3" style="margin-top:12px" id="scope"></div>
+  </div>
+
+  <div class="sec" id="metrics">
+    <div class="sh"><h2>How we would know it works</h2><p>Eight measures, none measured yet. No targets until there is a baseline, and none of them means anything until the team agrees what a successful run is.</p></div>
+    <div class="mets" id="mets"></div>
+    <div class="grid g2" style="margin-top:12px">
+      <div class="card"><span class="lab">Four ways a task can end</span><div class="ends" id="ends"></div><p class="muted small" style="margin:12px 0 0">Counting how a task passed, not only whether it passed, shows the hidden effort behind a good result. A high pass rate built on retries is expensive.</p></div>
+      <div class="card"><span class="lab">Where runs could drop out</span><div class="funnel" id="funnel"></div><p class="muted small" style="margin:12px 0 0">Shape only, no numbers. The widest loss between two steps is where design effort pays most.</p></div>
+    </div>
+  </div>
+
+  <div class="sec" id="risks">
+    <div class="sh"><h2>What could go wrong</h2><p>Placed by judgement, not by data. Until the first user and first use case are decided, nothing else can be sized.</p></div>
+    <div class="risks" id="risksG"></div>
+  </div>
+
+  <div class="sec" id="decisions">
+    <div class="sh"><h2>Sixteen open decisions</h2><p>Questions the founders must answer before building. The first four shape the most pages of this guide. Tick one off as it is settled; your ticks stay in this browser.</p></div>
+    <div class="decs" id="decs"></div>
+  </div>
+
+  <div class="sec" id="first">
+    <div class="sh"><h2>Five things to do first</h2><p>The next move is decisions, not features.</p></div>
+    <ol class="five" id="five"></ol>
+  </div>
+</section>
+
+<!-- ================= DOWNLOADS ================= -->
+<section class="page" id="p-downloads" data-photo="dl-wave">
+  <div class="hero"><img src="assets/photo/dl-wave.jpg" alt="Dark water rising into a wave"><canvas class="fld" id="fldDl"></canvas>
+    <div class="top"><img src="assets/img/wordmark.png" alt="AlterX"><span>Chapter 14</span></div>
+    <h1>Downloads</h1><p class="cap">Everything a designer, developer or agency needs to work with AlterX.</p></div>
+  <div class="sec" id="kit">
+    <div class="kit"><img src="assets/photo/sea.jpg" alt=""><div class="in"><div><h3>AlterX brand kit</h3><p style="margin:6px 0 0;font-size:13px;opacity:.8">Logos, photography, fonts, tokens and the reel. Version 2.0 · December 2026.</p></div>
+      <div class="n"><div><b>6</b><span>logo files</span></div><div><b>17</b><span>photos</span></div><div><b>3</b><span>typefaces</span></div><div><b>1</b><span>reel</span></div></div></div></div>
+  </div>
+  <div class="sec" id="files">
+    <div class="sh"><h2>Logo files</h2><p>PNG with transparency, cut from the master artwork. A vector master is still to come.</p></div>
+    <div class="files" id="dl"></div>
+  </div>
+  <div class="sec" id="photography">
+    <div class="sh"><h2>Photography</h2><p>Graded originals at 1800 px. Open any to save it.</p></div>
+    <div class="files" id="dlp"></div>
+  </div>
+  <div class="sec" id="code">
+    <div class="sh"><h2>Tokens</h2><p>Colour, type, space and radius as CSS variables or JSON.</p></div>
+    <div class="row" style="margin-bottom:12px"><button class="btn" id="cpCss">Copy CSS</button><button class="btn" id="cpJson">Copy JSON</button><a class="btn" href="https://www.fontshare.com/fonts/chillax" target="_blank" rel="noopener">Chillax ↗</a><a class="btn" href="https://www.fontshare.com/fonts/switzer" target="_blank" rel="noopener">Switzer ↗</a><a class="btn" href="https://fonts.google.com/specimen/Azeret+Mono" target="_blank" rel="noopener">Azeret Mono ↗</a></div>
+    <pre class="code" id="cssOut"></pre>
+  </div>
+  <div class="sec" id="credits">
+    <div class="sh"><h2>Credits</h2><p>Photography from Unsplash, used under the Unsplash License and graded for AlterX.</p></div>
+    <div class="card"><ul class="credits" id="cred"></ul></div>
+  </div>
+</section>
+
+<div class="next" id="nextNav"></div>
+<div class="foot"><span>AlterX strategy and brand book · v2.0 · December 2026 · content adapted from the team’s December 2026 strategy book</span><span>Use ← → to move between chapters</span></div>
+</main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="embed.js"></script>
+<script src="mark.js"></script>
+<script src="field.js"></script>
+<script src="vendor/rough.js"></script>
+<script src="sketch.js"></script>
+<script src="book.js"></script>
+<script src="app.js"></script>
+<script src="appkit.js"></script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="skH" x="-6%" y="-20%" width="112%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter><filter id="skH2" x="-4%" y="-400%" width="108%" height="900%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="19"/><feDisplacementMap in="SourceGraphic" scale="3.6"/></filter></svg>
+</body>
+</html>
