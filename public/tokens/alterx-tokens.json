@@ -1,0 +1,274 @@
+{
+  "name": "AlterX interface",
+  "version": "1.0",
+  "color": {
+    "bg": {
+      "value": "#191919",
+      "name": "Page",
+      "use": "The main area behind everything."
+    },
+    "pn": {
+      "value": "#1F1F1F",
+      "name": "Panel",
+      "use": "Sidebar, cards, panels."
+    },
+    "pn2": {
+      "value": "#252525",
+      "name": "Raised",
+      "use": "Buttons, inputs, tiles."
+    },
+    "ln": {
+      "value": "#303030",
+      "name": "Line",
+      "use": "Every edge and divider."
+    },
+    "ln2": {
+      "value": "#4A4A4A",
+      "name": "Strong line",
+      "use": "Button edges, keycaps."
+    },
+    "shd": {
+      "value": "#0C0C0C",
+      "name": "Shadow",
+      "use": "The hard drop shadow."
+    },
+    "mu": {
+      "value": "#8A8A86",
+      "name": "Muted",
+      "use": "Labels, hints, chart bars."
+    },
+    "tx": {
+      "value": "#C9C9C6",
+      "name": "Text",
+      "use": "Everything people read."
+    },
+    "ink": {
+      "value": "#F4F4F2",
+      "name": "Ink · in progress",
+      "use": "Headings, work in progress."
+    },
+    "hi": {
+      "value": "#35EFC0",
+      "name": "Mint",
+      "use": "Done, or your turn. The only accent."
+    },
+    "bad": {
+      "value": "#FF7A6B",
+      "name": "Red",
+      "use": "Stop and delete, nothing else."
+    },
+    "onhi": {
+      "value": "#141414",
+      "name": "On mint",
+      "use": "Text on a mint fill."
+    }
+  },
+  "font": {
+    "pixel": {
+      "family": "Silkscreen",
+      "weight": 400,
+      "case": "uppercase",
+      "use": "Names, labels, tags, keycaps, stat numbers. Always capitals."
+    },
+    "reading": {
+      "family": "Chillax",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "use": "Everything people read: sentences, buttons, chat, the record."
+    }
+  },
+  "size": {
+    "label": {
+      "value": "10–11px",
+      "use": "Silkscreen, +6% letter spacing"
+    },
+    "tag-keycap": {
+      "value": "10px",
+      "use": "Silkscreen"
+    },
+    "body": {
+      "value": "15.5px / 1.55",
+      "use": "Chillax 400"
+    },
+    "button": {
+      "value": "14.5px",
+      "use": "Chillax 500"
+    },
+    "small-button": {
+      "value": "13.5px",
+      "use": "Chillax 500"
+    },
+    "gate-question": {
+      "value": "20–21px / 1.35",
+      "use": "Chillax 500"
+    },
+    "screen-sentence": {
+      "value": "26–44px / 1.22",
+      "use": "Silkscreen (Arcade)"
+    },
+    "section-heading": {
+      "value": "22px",
+      "use": "Silkscreen"
+    },
+    "stat-number": {
+      "value": "26–40px",
+      "use": "Silkscreen"
+    },
+    "request-box": {
+      "value": "19px / 1.45",
+      "use": "Chillax 400"
+    }
+  },
+  "space": {
+    "gap": {
+      "value": "16px",
+      "use": "Default gap between blocks (12px in Compact)"
+    },
+    "page": {
+      "value": "44px 28px 70px",
+      "use": "Padding of a screen (26px 16px on phones)"
+    },
+    "panel": {
+      "value": "20px 22px",
+      "use": "Padding inside a panel"
+    },
+    "button": {
+      "value": "10px 18px",
+      "use": "Padding of a button (6px 12px small)"
+    },
+    "row": {
+      "value": "14px 16px",
+      "use": "Padding of a run row"
+    },
+    "width": {
+      "value": "1040px",
+      "use": "Widest a screen gets (820px for forms)"
+    }
+  },
+  "radius": {
+    "rad": {
+      "value": "12px",
+      "use": "Panels"
+    },
+    "radb": {
+      "value": "9px",
+      "use": "Buttons"
+    },
+    "rad2": {
+      "value": "10px",
+      "use": "Rows, tiles"
+    },
+    "kbd": {
+      "value": "5px",
+      "use": "Keycaps"
+    },
+    "tag": {
+      "value": "4px",
+      "use": "Tags"
+    }
+  },
+  "border": {
+    "width": "2px",
+    "color": "#303030",
+    "strong": "#4A4A4A"
+  },
+  "shadow": {
+    "psh": {
+      "value": "0 6px 0 #0C0C0C",
+      "use": "Panels: hard, straight down"
+    },
+    "bsh": {
+      "value": "0 4px 0 #0C0C0C",
+      "use": "Buttons, rows, chips"
+    },
+    "press": {
+      "value": "translateY(4px) + no shadow",
+      "use": "A pressed button"
+    }
+  },
+  "motion": {
+    "press": {
+      "duration": "60ms",
+      "easing": "none",
+      "use": "A button drops 4px while held"
+    },
+    "tick": {
+      "duration": "120ms",
+      "easing": "steps(2–3)",
+      "use": "Switch knob, trash can appearing"
+    },
+    "toast": {
+      "duration": "200ms",
+      "easing": "steps(4)",
+      "use": "Toast slides in"
+    },
+    "frame": {
+      "duration": "230ms",
+      "easing": "1 frame",
+      "use": "One frame of a bot"
+    },
+    "fold": {
+      "duration": "260ms",
+      "easing": "steps(4)",
+      "use": "A deleted row folds away"
+    },
+    "in": {
+      "duration": "300ms",
+      "easing": "steps(4)",
+      "use": "A chat message arrives"
+    },
+    "shake": {
+      "duration": "400ms",
+      "easing": "steps(6)",
+      "use": "Reject, stop, refuse"
+    },
+    "walk": {
+      "duration": "450ms",
+      "easing": "steps(6)",
+      "use": "The bot walks to the next stage"
+    },
+    "wipe": {
+      "duration": "450ms",
+      "easing": "steps(6)",
+      "use": "The intro screen closes"
+    },
+    "flash": {
+      "duration": "600ms",
+      "easing": "steps(3)",
+      "use": "A stage tile clears"
+    },
+    "beat": {
+      "duration": "650ms",
+      "easing": "none",
+      "use": "Runs move forward one step"
+    },
+    "burst": {
+      "duration": "700ms",
+      "easing": "steps(7)",
+      "use": "Approve, finish, add to team"
+    },
+    "coin": {
+      "duration": "900ms",
+      "easing": "steps(6)",
+      "use": "A coin floats up from a tile"
+    },
+    "blink": {
+      "duration": "1000ms",
+      "easing": "steps(2)",
+      "use": "Anything waiting for you"
+    },
+    "hold": {
+      "duration": "1200ms",
+      "easing": "steps(12)",
+      "use": "Hold to confirm"
+    },
+    "undo": {
+      "duration": "6000ms",
+      "easing": "linear",
+      "use": "The undo bar: the only smooth motion"
+    }
+  }
+}

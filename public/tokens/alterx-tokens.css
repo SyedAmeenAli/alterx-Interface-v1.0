@@ -1,0 +1,41 @@
+/* AlterX interface tokens v1.0. The same in every template: colours never change. */
+:root{
+  --bg:#191919; /* Page */
+  --pn:#1F1F1F; /* Panel */
+  --pn2:#252525; /* Raised */
+  --ln:#303030; /* Line */
+  --ln2:#4A4A4A; /* Strong line */
+  --shd:#0C0C0C; /* Shadow */
+  --mu:#8A8A86; /* Muted */
+  --tx:#C9C9C6; /* Text */
+  --ink:#F4F4F2; /* Ink · in progress */
+  --hi:#35EFC0; /* Mint */
+  --bad:#FF7A6B; /* Red */
+  --onhi:#141414; /* On mint */
+  --go:#35EFC0;   /* done (same as mint) */
+  --run:#F4F4F2;  /* in progress (same as ink) */
+  --px:'Silkscreen',monospace;
+  --f:'Chillax',system-ui,sans-serif;
+  --bw:2px;       /* every edge */
+  --rad:12px; /* Panels */
+  --radb:9px; /* Buttons */
+  --rad2:10px; /* Rows, tiles */
+  --psh:0 6px 0 #0C0C0C;
+  --bsh:0 4px 0 #0C0C0C;
+  --gap:16px;
+  --t-press:60ms;
+  --t-tick:120ms; /* steps(2–3) */
+  --t-toast:200ms; /* steps(4) */
+  --t-fold:260ms; /* steps(4) */
+  --t-in:300ms; /* steps(4) */
+  --t-shake:400ms; /* steps(6) */
+  --t-walk:450ms; /* steps(6) */
+  --t-wipe:450ms; /* steps(6) */
+  --t-flash:600ms; /* steps(3) */
+  --t-beat:650ms;
+  --t-burst:700ms; /* steps(7) */
+  --t-coin:900ms; /* steps(6) */
+  --t-blink:1000ms; /* steps(2) */
+  --t-hold:1200ms; /* steps(12) */
+  --t-undo:6000ms; /* linear */
+}

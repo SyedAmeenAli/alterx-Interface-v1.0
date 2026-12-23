@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tokens · AlterX Interface v1.0</title>
+<meta name="description" content="The exact values the app is built from. Click a colour to copy it, or copy the whole set as CSS variables or JSON.">
+<meta name="theme-color" content="#191919">
+<link rel="icon" type="image/png" href="/assets/img/app-mark.png">
+<link rel="preload" href="/assets/fonts/Silkscreen-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/chillax-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/kit.css">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body class="kit t-arcade" data-page="tokens">
+<a class="x-skip" href="#main">Skip to the content</a>
+<header class="x-hd">
+  <button class="ibtn x-menu" aria-label="Menu" aria-expanded="false" aria-controls="sn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="x-logo" href="/" aria-label="AlterX Interface v1.0, home"><img src="/assets/img/wordmark.png" alt="AlterX" width="104" height="17"><span class="tag">Interface v1.0</span></a>
+  <span class="sp"></span>
+  <a class="x-ext" href="https://github.com/SyedAmeenAli/alterx-Brand-Identity-" rel="noopener">Brand identity ↗</a>
+  <a class="btn ink sm" href="/live/">Open the app</a>
+</header>
+<div class="x-shell">
+<nav class="x-sn" id="sn" aria-label="Sections">
+  <a href="/"><i>00</i>Home</a>
+  <span class="lab x-snl">The interface</span>
+  <a href="/live/"><i>01</i>Live app</a><a href="/principles/"><i>02</i>Principles</a><a href="/screens/"><i>03</i>Screens</a><a href="/components/"><i>04</i>Components</a><a href="/patterns/"><i>05</i>Patterns</a><a href="/effects/"><i>06</i>Effects and motion</a><a href="/bots/"><i>07</i>Pixel bots</a><a href="/templates/"><i>08</i>Templates</a><a href="/sound/"><i>09</i>Sound</a><a href="/writing/"><i>10</i>Writing</a><a href="/tokens/" aria-current="page"><i>11</i>Tokens</a>
+  <div class="x-snb"><a href="/app/">The app, full screen ↗</a><a href="https://github.com/SyedAmeenAli/alterx-Brand-Identity-" rel="noopener">AlterX brand identity ↗</a></div>
+</nav>
+<main class="x-mn" id="main">
+<div class="x-in">
+<header class="x-ph"><span class="lab">11 · Tokens</span><h1 class="x-h1">Tokens</h1><p class="x-lead">The exact values the app is built from. Click a colour to copy it, or copy the whole set as CSS variables or JSON.</p><nav class="x-toc" aria-label="On this page"><a class="chip" href="#colour">Colour</a><a class="chip" href="#type">Type</a><a class="chip" href="#space">Spacing</a><a class="chip" href="#shape">Corners and shadows</a><a class="chip" href="#motion">Motion</a><a class="chip" href="#files">CSS and JSON</a></nav></header>
+
+<section class="x-sec" id="colour"><h2 class="x-h2">Colour</h2><p class="x-p">Twelve colours, the same in every template. Mint is the only accent; red is only for stop and delete. No yellow, no gradients, no glass, no glow except a bot’s eyes. The agents’ own colours appear only on their bots and stats.</p>
+<div class="x-sw"><button data-hex="#191919" title="Copy #191919"><i style="background:#191919"></i><span><b>Page</b><code>--bg #191919</code><br>The main area behind everything.</span></button><button data-hex="#1F1F1F" title="Copy #1F1F1F"><i style="background:#1F1F1F"></i><span><b>Panel</b><code>--pn #1F1F1F</code><br>Sidebar, cards, panels.</span></button><button data-hex="#252525" title="Copy #252525"><i style="background:#252525"></i><span><b>Raised</b><code>--pn2 #252525</code><br>Buttons, inputs, tiles.</span></button><button data-hex="#303030" title="Copy #303030"><i style="background:#303030"></i><span><b>Line</b><code>--ln #303030</code><br>Every edge and divider.</span></button><button data-hex="#4A4A4A" title="Copy #4A4A4A"><i style="background:#4A4A4A"></i><span><b>Strong line</b><code>--ln2 #4A4A4A</code><br>Button edges, keycaps.</span></button><button data-hex="#0C0C0C" title="Copy #0C0C0C"><i style="background:#0C0C0C"></i><span><b>Shadow</b><code>--shd #0C0C0C</code><br>The hard drop shadow.</span></button><button data-hex="#8A8A86" title="Copy #8A8A86"><i style="background:#8A8A86"></i><span><b>Muted</b><code>--mu #8A8A86</code><br>Labels, hints, chart bars.</span></button><button data-hex="#C9C9C6" title="Copy #C9C9C6"><i style="background:#C9C9C6"></i><span><b>Text</b><code>--tx #C9C9C6</code><br>Everything people read.</span></button><button data-hex="#F4F4F2" title="Copy #F4F4F2"><i style="background:#F4F4F2"></i><span><b>Ink · in progress</b><code>--ink #F4F4F2</code><br>Headings, work in progress.</span></button><button data-hex="#35EFC0" title="Copy #35EFC0"><i style="background:#35EFC0"></i><span><b>Mint</b><code>--hi #35EFC0</code><br>Done, or your turn. The only accent.</span></button><button data-hex="#FF7A6B" title="Copy #FF7A6B"><i style="background:#FF7A6B"></i><span><b>Red</b><code>--bad #FF7A6B</code><br>Stop and delete, nothing else.</span></button><button data-hex="#141414" title="Copy #141414"><i style="background:#141414"></i><span><b>On mint</b><code>--onhi #141414</code><br>Text on a mint fill.</span></button></div></section>
+<section class="x-sec" id="type"><h2 class="x-h2">Type</h2><p class="x-p">Two typefaces. Silkscreen for names, Chillax for reading.</p><div class="x-g2">
+<div class="x-box"><span class="lab">Silkscreen 400 · pixel</span><p class="px" style="font-size:34px;color:var(--ink);margin:14px 0 10px;line-height:1.1">Level clear</p><p class="x-small">Names, labels, tags, keycaps, stat numbers. Always capitals.</p></div>
+<div class="x-box"><span class="lab">Chillax 400 · 500 · 600</span><p style="font:500 24px/1.35 var(--f);color:var(--ink);margin:14px 0 10px">dev-1 wants to install a package.</p><p class="x-small">Everything people read: sentences, buttons, chat, the record.</p></div></div>
+<div style="margin-top:18px"><div class="x-tw"><table class="x-t "><thead><tr><th>Use</th><th>Size</th><th>Font</th></tr></thead><tbody><tr><td>Label</td><td>10–11px</td><td>Silkscreen, +6% letter spacing</td></tr><tr><td>Tag · keycap</td><td>10px</td><td>Silkscreen</td></tr><tr><td>Body</td><td>15.5px / 1.55</td><td>Chillax 400</td></tr><tr><td>Button</td><td>14.5px</td><td>Chillax 500</td></tr><tr><td>Small button</td><td>13.5px</td><td>Chillax 500</td></tr><tr><td>Gate question</td><td>20–21px / 1.35</td><td>Chillax 500</td></tr><tr><td>Screen sentence</td><td>26–44px / 1.22</td><td>Silkscreen (Arcade)</td></tr><tr><td>Section heading</td><td>22px</td><td>Silkscreen</td></tr><tr><td>Stat number</td><td>26–40px</td><td>Silkscreen</td></tr><tr><td>Request box</td><td>19px / 1.45</td><td>Chillax 400</td></tr></tbody></table></div></div></section>
+<section class="x-sec" id="space"><h2 class="x-h2">Spacing</h2><div class="x-tw"><table class="x-t "><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td class="px">gap</td><td class="nw">16px</td><td>Default gap between blocks (12px in Compact)</td></tr><tr><td class="px">page</td><td class="nw">44px 28px 70px</td><td>Padding of a screen (26px 16px on phones)</td></tr><tr><td class="px">panel</td><td class="nw">20px 22px</td><td>Padding inside a panel</td></tr><tr><td class="px">button</td><td class="nw">10px 18px</td><td>Padding of a button (6px 12px small)</td></tr><tr><td class="px">row</td><td class="nw">14px 16px</td><td>Padding of a run row</td></tr><tr><td class="px">width</td><td class="nw">1040px</td><td>Widest a screen gets (820px for forms)</td></tr></tbody></table></div></section>
+<section class="x-sec" id="shape"><h2 class="x-h2">Corners, edges and shadows</h2><p class="x-p">Arcade values. Templates change these and nothing else (see <a href="/templates/">Templates</a>).</p><div class="x-g2"><div class="x-tw"><table class="x-t "><thead><tr><th>Corner</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td class="px">rad</td><td>12px</td><td>Panels</td></tr><tr><td class="px">radb</td><td>9px</td><td>Buttons</td></tr><tr><td class="px">rad2</td><td>10px</td><td>Rows, tiles</td></tr><tr><td class="px">kbd</td><td>5px</td><td>Keycaps</td></tr><tr><td class="px">tag</td><td>4px</td><td>Tags</td></tr></tbody></table></div><div class="x-tw"><table class="x-t "><thead><tr><th>Shadow</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td class="px">psh</td><td class="nw">0 6px 0 #0C0C0C</td><td>Panels: hard, straight down</td></tr><tr><td class="px">bsh</td><td class="nw">0 4px 0 #0C0C0C</td><td>Buttons, rows, chips</td></tr><tr><td class="px">press</td><td class="nw">translateY(4px) + no shadow</td><td>A pressed button</td></tr><tr><td class="px">edge</td><td>2px #303030</td><td>Every edge; #4A4A4A on buttons</td></tr></tbody></table></div></div></section>
+<section class="x-sec" id="motion"><h2 class="x-h2">Motion</h2><p class="x-p">Durations and steps. See every one moving on <a href="/effects/">Effects and motion</a>.</p><div class="x-tw"><table class="x-t "><thead><tr><th>Token</th><th>Time</th><th>Steps</th><th>Use</th></tr></thead><tbody><tr><td class="px">press</td><td class="nw">60ms</td><td class="nw">—</td><td>A button drops 4px while held</td></tr><tr><td class="px">tick</td><td class="nw">120ms</td><td class="nw">steps(2–3)</td><td>Switch knob, trash can appearing</td></tr><tr><td class="px">toast</td><td class="nw">200ms</td><td class="nw">steps(4)</td><td>Toast slides in</td></tr><tr><td class="px">frame</td><td class="nw">230ms</td><td class="nw">1 frame</td><td>One frame of a bot</td></tr><tr><td class="px">fold</td><td class="nw">260ms</td><td class="nw">steps(4)</td><td>A deleted row folds away</td></tr><tr><td class="px">in</td><td class="nw">300ms</td><td class="nw">steps(4)</td><td>A chat message arrives</td></tr><tr><td class="px">shake</td><td class="nw">400ms</td><td class="nw">steps(6)</td><td>Reject, stop, refuse</td></tr><tr><td class="px">walk</td><td class="nw">450ms</td><td class="nw">steps(6)</td><td>The bot walks to the next stage</td></tr><tr><td class="px">wipe</td><td class="nw">450ms</td><td class="nw">steps(6)</td><td>The intro screen closes</td></tr><tr><td class="px">flash</td><td class="nw">600ms</td><td class="nw">steps(3)</td><td>A stage tile clears</td></tr><tr><td class="px">beat</td><td class="nw">650ms</td><td class="nw">—</td><td>Runs move forward one step</td></tr><tr><td class="px">burst</td><td class="nw">700ms</td><td class="nw">steps(7)</td><td>Approve, finish, add to team</td></tr><tr><td class="px">coin</td><td class="nw">900ms</td><td class="nw">steps(6)</td><td>A coin floats up from a tile</td></tr><tr><td class="px">blink</td><td class="nw">1000ms</td><td class="nw">steps(2)</td><td>Anything waiting for you</td></tr><tr><td class="px">hold</td><td class="nw">1200ms</td><td class="nw">steps(12)</td><td>Hold to confirm</td></tr><tr><td class="px">undo</td><td class="nw">6000ms</td><td class="nw">linear</td><td>The undo bar: the only smooth motion</td></tr></tbody></table></div></section>
+<section class="x-sec" id="files"><h2 class="x-h2">CSS and JSON</h2><p class="x-p">Copy them, or download the files.</p><div class="x-cta" style="margin-bottom:16px"><a class="btn hi" href="/tokens/alterx-tokens.css" download>Download CSS</a><a class="btn" href="/tokens/alterx-tokens.json" download>Download JSON</a></div>
+<div class="x-code2"><div class="x-code"><div class="x-codeh"><span class="lab">CSS</span><span class="sp"></span><button class="btn sm x-copy" type="button">Copy CSS</button></div><pre class="tall"><code>/* AlterX interface tokens v1.0. The same in every template: colours never change. */
+:root{
+  --bg:#191919; /* Page */
+  --pn:#1F1F1F; /* Panel */
+  --pn2:#252525; /* Raised */
+  --ln:#303030; /* Line */
+  --ln2:#4A4A4A; /* Strong line */
+  --shd:#0C0C0C; /* Shadow */
+  --mu:#8A8A86; /* Muted */
+  --tx:#C9C9C6; /* Text */
+  --ink:#F4F4F2; /* Ink · in progress */
+  --hi:#35EFC0; /* Mint */
+  --bad:#FF7A6B; /* Red */
+  --onhi:#141414; /* On mint */
+  --go:#35EFC0;   /* done (same as mint) */
+  --run:#F4F4F2;  /* in progress (same as ink) */
+  --px:&#39;Silkscreen&#39;,monospace;
+  --f:&#39;Chillax&#39;,system-ui,sans-serif;
+  --bw:2px;       /* every edge */
+  --rad:12px; /* Panels */
+  --radb:9px; /* Buttons */
+  --rad2:10px; /* Rows, tiles */
+  --psh:0 6px 0 #0C0C0C;
+  --bsh:0 4px 0 #0C0C0C;
+  --gap:16px;
+  --t-press:60ms;
+  --t-tick:120ms; /* steps(2–3) */
+  --t-toast:200ms; /* steps(4) */
+  --t-fold:260ms; /* steps(4) */
+  --t-in:300ms; /* steps(4) */
+  --t-shake:400ms; /* steps(6) */
+  --t-walk:450ms; /* steps(6) */
+  --t-wipe:450ms; /* steps(6) */
+  --t-flash:600ms; /* steps(3) */
+  --t-beat:650ms;
+  --t-burst:700ms; /* steps(7) */
+  --t-coin:900ms; /* steps(6) */
+  --t-blink:1000ms; /* steps(2) */
+  --t-hold:1200ms; /* steps(12) */
+  --t-undo:6000ms; /* linear */
+}</code></pre></div><div class="x-code"><div class="x-codeh"><span class="lab">JSON</span><span class="sp"></span><button class="btn sm x-copy" type="button">Copy JSON</button></div><pre class="tall"><code>{
+  &quot;name&quot;: &quot;AlterX interface&quot;,
+  &quot;version&quot;: &quot;1.0&quot;,
+  &quot;color&quot;: {
+    &quot;bg&quot;: {
+      &quot;value&quot;: &quot;#191919&quot;,
+      &quot;name&quot;: &quot;Page&quot;,
+      &quot;use&quot;: &quot;The main area behind everything.&quot;
+    },
+    &quot;pn&quot;: {
+      &quot;value&quot;: &quot;#1F1F1F&quot;,
+      &quot;name&quot;: &quot;Panel&quot;,
+      &quot;use&quot;: &quot;Sidebar, cards, panels.&quot;
+    },
+    &quot;pn2&quot;: {
+      &quot;value&quot;: &quot;#252525&quot;,
+      &quot;name&quot;: &quot;Raised&quot;,
+      &quot;use&quot;: &quot;Buttons, inputs, tiles.&quot;
+    },
+    &quot;ln&quot;: {
+      &quot;value&quot;: &quot;#303030&quot;,
+      &quot;name&quot;: &quot;Line&quot;,
+      &quot;use&quot;: &quot;Every edge and divider.&quot;
+    },
+    &quot;ln2&quot;: {
+      &quot;value&quot;: &quot;#4A4A4A&quot;,
+      &quot;name&quot;: &quot;Strong line&quot;,
+      &quot;use&quot;: &quot;Button edges, keycaps.&quot;
+    },
+    &quot;shd&quot;: {
+      &quot;value&quot;: &quot;#0C0C0C&quot;,
+      &quot;name&quot;: &quot;Shadow&quot;,
+      &quot;use&quot;: &quot;The hard drop shadow.&quot;
+    },
+    &quot;mu&quot;: {
+      &quot;value&quot;: &quot;#8A8A86&quot;,
+      &quot;name&quot;: &quot;Muted&quot;,
+      &quot;use&quot;: &quot;Labels, hints, chart bars.&quot;
+    },
+    &quot;tx&quot;: {
+      &quot;value&quot;: &quot;#C9C9C6&quot;,
+      &quot;name&quot;: &quot;Text&quot;,
+      &quot;use&quot;: &quot;Everything people read.&quot;
+    },
+    &quot;ink&quot;: {
+      &quot;value&quot;: &quot;#F4F4F2&quot;,
+      &quot;name&quot;: &quot;Ink · in progress&quot;,
+      &quot;use&quot;: &quot;Headings, work in progress.&quot;
+    },
+    &quot;hi&quot;: {
+      &quot;value&quot;: &quot;#35EFC0&quot;,
+      &quot;name&quot;: &quot;Mint&quot;,
+      &quot;use&quot;: &quot;Done, or your turn. The only accent.&quot;
+    },
+    &quot;bad&quot;: {
+      &quot;value&quot;: &quot;#FF7A6B&quot;,
+      &quot;name&quot;: &quot;Red&quot;,
+      &quot;use&quot;: &quot;Stop and delete, nothing else.&quot;
+    },
+    &quot;onhi&quot;: {
+      &quot;value&quot;: &quot;#141414&quot;,
+      &quot;name&quot;: &quot;On mint&quot;,
+      &quot;use&quot;: &quot;Text on a mint fill.&quot;
+    }
+  },
+  &quot;font&quot;: {
+    &quot;pixel&quot;: {
+      &quot;family&quot;: &quot;Silkscreen&quot;,
+      &quot;weight&quot;: 400,
+      &quot;case&quot;: &quot;uppercase&quot;,
+      &quot;use&quot;: &quot;Names, labels, tags, keycaps, stat numbers. Always capitals.&quot;
+    },
+    &quot;reading&quot;: {
+      &quot;family&quot;: &quot;Chillax&quot;,
+      &quot;weights&quot;: [
+        400,
+        500,
+        600
+      ],
+      &quot;use&quot;: &quot;Everything people read: sentences, buttons, chat, the record.&quot;
+    }
+  },
+  &quot;size&quot;: {
+    &quot;label&quot;: {
+      &quot;value&quot;: &quot;10–11px&quot;,
+      &quot;use&quot;: &quot;Silkscreen, +6% letter spacing&quot;
+    },
+    &quot;tag-keycap&quot;: {
+      &quot;value&quot;: &quot;10px&quot;,
+      &quot;use&quot;: &quot;Silkscreen&quot;
+    },
+    &quot;body&quot;: {
+      &quot;value&quot;: &quot;15.5px / 1.55&quot;,
+      &quot;use&quot;: &quot;Chillax 400&quot;
+    },
+    &quot;button&quot;: {
+      &quot;value&quot;: &quot;14.5px&quot;,
+      &quot;use&quot;: &quot;Chillax 500&quot;
+    },
+    &quot;small-button&quot;: {
+      &quot;value&quot;: &quot;13.5px&quot;,
+      &quot;use&quot;: &quot;Chillax 500&quot;
+    },
+    &quot;gate-question&quot;: {
+      &quot;value&quot;: &quot;20–21px / 1.35&quot;,
+      &quot;use&quot;: &quot;Chillax 500&quot;
+    },
+    &quot;screen-sentence&quot;: {
+      &quot;value&quot;: &quot;26–44px / 1.22&quot;,
+      &quot;use&quot;: &quot;Silkscreen (Arcade)&quot;
+    },
+    &quot;section-heading&quot;: {
+      &quot;value&quot;: &quot;22px&quot;,
+      &quot;use&quot;: &quot;Silkscreen&quot;
+    },
+    &quot;stat-number&quot;: {
+      &quot;value&quot;: &quot;26–40px&quot;,
+      &quot;use&quot;: &quot;Silkscreen&quot;
+    },
+    &quot;request-box&quot;: {
+      &quot;value&quot;: &quot;19px / 1.45&quot;,
+      &quot;use&quot;: &quot;Chillax 400&quot;
+    }
+  },
+  &quot;space&quot;: {
+    &quot;gap&quot;: {
+      &quot;value&quot;: &quot;16px&quot;,
+      &quot;use&quot;: &quot;Default gap between blocks (12px in Compact)&quot;
+    },
+    &quot;page&quot;: {
+      &quot;value&quot;: &quot;44px 28px 70px&quot;,
+      &quot;use&quot;: &quot;Padding of a screen (26px 16px on phones)&quot;
+    },
+    &quot;panel&quot;: {
+      &quot;value&quot;: &quot;20px 22px&quot;,
+      &quot;use&quot;: &quot;Padding inside a panel&quot;
+    },
+    &quot;button&quot;: {
+      &quot;value&quot;: &quot;10px 18px&quot;,
+      &quot;use&quot;: &quot;Padding of a button (6px 12px small)&quot;
+    },
+    &quot;row&quot;: {
+      &quot;value&quot;: &quot;14px 16px&quot;,
+      &quot;use&quot;: &quot;Padding of a run row&quot;
+    },
+    &quot;width&quot;: {
+      &quot;value&quot;: &quot;1040px&quot;,
+      &quot;use&quot;: &quot;Widest a screen gets (820px for forms)&quot;
+    }
+  },
+  &quot;radius&quot;: {
+    &quot;rad&quot;: {
+      &quot;value&quot;: &quot;12px&quot;,
+      &quot;use&quot;: &quot;Panels&quot;
+    },
+    &quot;radb&quot;: {
+      &quot;value&quot;: &quot;9px&quot;,
+      &quot;use&quot;: &quot;Buttons&quot;
+    },
+    &quot;rad2&quot;: {
+      &quot;value&quot;: &quot;10px&quot;,
+      &quot;use&quot;: &quot;Rows, tiles&quot;
+    },
+    &quot;kbd&quot;: {
+      &quot;value&quot;: &quot;5px&quot;,
+      &quot;use&quot;: &quot;Keycaps&quot;
+    },
+    &quot;tag&quot;: {
+      &quot;value&quot;: &quot;4px&quot;,
+      &quot;use&quot;: &quot;Tags&quot;
+    }
+  },
+  &quot;border&quot;: {
+    &quot;width&quot;: &quot;2px&quot;,
+    &quot;color&quot;: &quot;#303030&quot;,
+    &quot;strong&quot;: &quot;#4A4A4A&quot;
+  },
+  &quot;shadow&quot;: {
+    &quot;psh&quot;: {
+      &quot;value&quot;: &quot;0 6px 0 #0C0C0C&quot;,
+      &quot;use&quot;: &quot;Panels: hard, straight down&quot;
+    },
+    &quot;bsh&quot;: {
+      &quot;value&quot;: &quot;0 4px 0 #0C0C0C&quot;,
+      &quot;use&quot;: &quot;Buttons, rows, chips&quot;
+    },
+    &quot;press&quot;: {
+      &quot;value&quot;: &quot;translateY(4px) + no shadow&quot;,
+      &quot;use&quot;: &quot;A pressed button&quot;
+    }
+  },
+  &quot;motion&quot;: {
+    &quot;press&quot;: {
+      &quot;duration&quot;: &quot;60ms&quot;,
+      &quot;easing&quot;: &quot;none&quot;,
+      &quot;use&quot;: &quot;A button drops 4px while held&quot;
+    },
+    &quot;tick&quot;: {
+      &quot;duration&quot;: &quot;120ms&quot;,
+      &quot;easing&quot;: &quot;steps(2–3)&quot;,
+      &quot;use&quot;: &quot;Switch knob, trash can appearing&quot;
+    },
+    &quot;toast&quot;: {
+      &quot;duration&quot;: &quot;200ms&quot;,
+      &quot;easing&quot;: &quot;steps(4)&quot;,
+      &quot;use&quot;: &quot;Toast slides in&quot;
+    },
+    &quot;frame&quot;: {
+      &quot;duration&quot;: &quot;230ms&quot;,
+      &quot;easing&quot;: &quot;1 frame&quot;,
+      &quot;use&quot;: &quot;One frame of a bot&quot;
+    },
+    &quot;fold&quot;: {
+      &quot;duration&quot;: &quot;260ms&quot;,
+      &quot;easing&quot;: &quot;steps(4)&quot;,
+      &quot;use&quot;: &quot;A deleted row folds away&quot;
+    },
+    &quot;in&quot;: {
+      &quot;duration&quot;: &quot;300ms&quot;,
+      &quot;easing&quot;: &quot;steps(4)&quot;,
+      &quot;use&quot;: &quot;A chat message arrives&quot;
+    },
+    &quot;shake&quot;: {
+      &quot;duration&quot;: &quot;400ms&quot;,
+      &quot;easing&quot;: &quot;steps(6)&quot;,
+      &quot;use&quot;: &quot;Reject, stop, refuse&quot;
+    },
+    &quot;walk&quot;: {
+      &quot;duration&quot;: &quot;450ms&quot;,
+      &quot;easing&quot;: &quot;steps(6)&quot;,
+      &quot;use&quot;: &quot;The bot walks to the next stage&quot;
+    },
+    &quot;wipe&quot;: {
+      &quot;duration&quot;: &quot;450ms&quot;,
+      &quot;easing&quot;: &quot;steps(6)&quot;,
+      &quot;use&quot;: &quot;The intro screen closes&quot;
+    },
+    &quot;flash&quot;: {
+      &quot;duration&quot;: &quot;600ms&quot;,
+      &quot;easing&quot;: &quot;steps(3)&quot;,
+      &quot;use&quot;: &quot;A stage tile clears&quot;
+    },
+    &quot;beat&quot;: {
+      &quot;duration&quot;: &quot;650ms&quot;,
+      &quot;easing&quot;: &quot;none&quot;,
+      &quot;use&quot;: &quot;Runs move forward one step&quot;
+    },
+    &quot;burst&quot;: {
+      &quot;duration&quot;: &quot;700ms&quot;,
+      &quot;easing&quot;: &quot;steps(7)&quot;,
+      &quot;use&quot;: &quot;Approve, finish, add to team&quot;
+    },
+    &quot;coin&quot;: {
+      &quot;duration&quot;: &quot;900ms&quot;,
+      &quot;easing&quot;: &quot;steps(6)&quot;,
+      &quot;use&quot;: &quot;A coin floats up from a tile&quot;
+    },
+    &quot;blink&quot;: {
+      &quot;duration&quot;: &quot;1000ms&quot;,
+      &quot;easing&quot;: &quot;steps(2)&quot;,
+      &quot;use&quot;: &quot;Anything waiting for you&quot;
+    },
+    &quot;hold&quot;: {
+      &quot;duration&quot;: &quot;1200ms&quot;,
+      &quot;easing&quot;: &quot;steps(12)&quot;,
+      &quot;use&quot;: &quot;Hold to confirm&quot;
+    },
+    &quot;undo&quot;: {
+      &quot;duration&quot;: &quot;6000ms&quot;,
+      &quot;easing&quot;: &quot;linear&quot;,
+      &quot;use&quot;: &quot;The undo bar: the only smooth motion&quot;
+    }
+  }
+}</code></pre></div></div></section>
+<footer class="x-ft">
+  <div><img src="/assets/img/wordmark.png" alt="AlterX" width="86" height="14"><p class="x-small">AlterX Interface v1.0. The app, every screen, component, pattern, effect, bot, template and sound, with the code to build them.</p><p class="x-small" style="margin-top:10px">Sister site: <a href="https://github.com/SyedAmeenAli/alterx-Brand-Identity-" rel="noopener">AlterX brand identity ↗</a></p></div>
+  <nav aria-label="All pages"><a href="/">Home</a><a href="/live/">Live app</a><a href="/principles/">Principles</a><a href="/screens/">Screens</a><a href="/components/">Components</a><a href="/patterns/">Patterns</a><a href="/effects/">Effects and motion</a><a href="/bots/">Pixel bots</a><a href="/templates/">Templates</a><a href="/sound/">Sound</a><a href="/writing/">Writing</a><a href="/tokens/">Tokens</a><a href="/app/">The app, full screen</a></nav>
+</footer>
+</div>
+</main>
+</div>
+<script src="/js/engine.js"></script>
+<script src="/js/site.js"></script>
+</body>
+</html>

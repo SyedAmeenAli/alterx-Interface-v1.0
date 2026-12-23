@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sound · AlterX Interface v1.0</title>
+<meta name="description" content="Ten short 8-bit sounds tell you what happened without looking. They are on in Arcade and off in the other templates.">
+<meta name="theme-color" content="#191919">
+<link rel="icon" type="image/png" href="/assets/img/app-mark.png">
+<link rel="preload" href="/assets/fonts/Silkscreen-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/chillax-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/kit.css">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body class="kit t-arcade" data-page="sound">
+<a class="x-skip" href="#main">Skip to the content</a>
+<header class="x-hd">
+  <button class="ibtn x-menu" aria-label="Menu" aria-expanded="false" aria-controls="sn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="x-logo" href="/" aria-label="AlterX Interface v1.0, home"><img src="/assets/img/wordmark.png" alt="AlterX" width="104" height="17"><span class="tag">Interface v1.0</span></a>
+  <span class="sp"></span>
+  <a class="x-ext" href="https://github.com/SyedAmeenAli/alterx-Brand-Identity-" rel="noopener">Brand identity ↗</a>
+  <a class="btn ink sm" href="/live/">Open the app</a>
+</header>
+<div class="x-shell">
+<nav class="x-sn" id="sn" aria-label="Sections">
+  <a href="/"><i>00</i>Home</a>
+  <span class="lab x-snl">The interface</span>
+  <a href="/live/"><i>01</i>Live app</a><a href="/principles/"><i>02</i>Principles</a><a href="/screens/"><i>03</i>Screens</a><a href="/components/"><i>04</i>Components</a><a href="/patterns/"><i>05</i>Patterns</a><a href="/effects/"><i>06</i>Effects and motion</a><a href="/bots/"><i>07</i>Pixel bots</a><a href="/templates/"><i>08</i>Templates</a><a href="/sound/" aria-current="page"><i>09</i>Sound</a><a href="/writing/"><i>10</i>Writing</a><a href="/tokens/"><i>11</i>Tokens</a>
+  <div class="x-snb"><a href="/app/">The app, full screen ↗</a><a href="https://github.com/SyedAmeenAli/alterx-Brand-Identity-" rel="noopener">AlterX brand identity ↗</a></div>
+</nav>
+<main class="x-mn" id="main">
+<div class="x-in">
+<header class="x-ph"><span class="lab">09 · Sound</span><h1 class="x-h1">Sound</h1><p class="x-lead">Ten short 8-bit sounds tell you what happened without looking. They are on in Arcade and off in the other templates.</p><nav class="x-toc" aria-label="On this page"><a class="chip" href="#all">All ten</a><a class="chip" href="#rules">Rules</a><a class="chip" href="#code">The code</a></nav></header>
+
+<section class="x-sec" id="all"><h2 class="x-h2">All ten sounds</h2><p class="x-p">Press a sound to hear it. The bars show its notes: height is the pitch, width is the length.</p>
+<div class="row" style="margin-bottom:18px"><span class="lab">Volume</span><input type="range" id="xVol" min="0" max="1" step="0.1" value="0.6" aria-label="Volume"></div>
+<div class="x-snd" data-sounds><div class="x-sndc"><button class="btn" data-snd="start">Play Start</button><div><h3 class="x-h3" style="margin:0">Start</h3><p>A run begins: you press Start the run, retry a stage, or press start on the intro.</p><div class="x-notes" aria-hidden="true"><i style="width:11px;height:25px"></i><i style="width:11px;height:28px"></i><i style="width:11px;height:31px"></i><i style="width:26px;height:35px"></i></div><p class="x-small" style="margin-top:6px">523 Hz 70ms · 659 Hz 70ms · 784 Hz 70ms · 1047 Hz 160ms</p></div></div><div class="x-sndc"><button class="btn" data-snd="clear">Play Clear</button><div><h3 class="x-h3" style="margin:0">Clear</h3><p>A stage clears. Also when a hold completes.</p><div class="x-notes" aria-hidden="true"><i style="width:10px;height:31px"></i><i style="width:16px;height:37px"></i></div><p class="x-small" style="margin-top:6px">784 Hz 60ms · 1175 Hz 100ms</p></div></div><div class="x-sndc"><button class="btn" data-snd="coin">Play Coin</button><div><h3 class="x-h3" style="margin:0">Coin</h3><p>Sound is switched on, or the volume slider is let go.</p><div class="x-notes" aria-hidden="true"><i style="width:8px;height:34px"></i><i style="width:19px;height:38px"></i></div><p class="x-small" style="margin-top:6px">988 Hz 50ms · 1319 Hz 120ms</p></div></div><div class="x-sndc"><button class="btn go" data-snd="gate">Play Gate</button><div><h3 class="x-h3" style="margin:0">Gate</h3><p>A run stops at a gate, or at its spending limit. You are needed.</p><div class="x-notes" aria-hidden="true"><i style="width:14px;height:33px"></i><i style="width:14px;height:28px"></i><i style="width:14px;height:33px"></i><i style="width:22px;height:28px"></i></div><p class="x-small" style="margin-top:6px">880 Hz 90ms · 660 Hz 90ms · 880 Hz 90ms · 660 Hz 140ms</p></div></div><div class="x-sndc"><button class="btn" data-snd="yes">Play Yes</button><div><h3 class="x-h3" style="margin:0">Yes</h3><p>You approve, undo a delete, add an agent to the team or save a workflow.</p><div class="x-notes" aria-hidden="true"><i style="width:8px;height:25px"></i><i style="width:8px;height:28px"></i><i style="width:8px;height:31px"></i><i style="width:8px;height:35px"></i><i style="width:22px;height:38px"></i></div><p class="x-small" style="margin-top:6px">523 Hz 50ms · 659 Hz 50ms · 784 Hz 50ms · 1047 Hz 50ms · 1319 Hz 140ms</p></div></div><div class="x-sndc"><button class="btn" data-snd="no">Play No</button><div><h3 class="x-h3" style="margin:0">No</h3><p>You reject, stop a run, delete something or take an agent off the team.</p><div class="x-notes" aria-hidden="true"><i style="width:14px;height:21px"></i><i style="width:14px;height:18px"></i><i style="width:29px;height:15px"></i></div><p class="x-small" style="margin-top:6px">392 Hz 90ms · 330 Hz 90ms · 262 Hz 180ms</p></div></div><div class="x-sndc"><button class="btn" data-snd="done">Play Done</button><div><h3 class="x-h3" style="margin:0">Done</h3><p>A run finishes. Also the Test button in Settings.</p><div class="x-notes" aria-hidden="true"><i style="width:13px;height:25px"></i><i style="width:13px;height:28px"></i><i style="width:13px;height:31px"></i><i style="width:22px;height:35px"></i><i style="width:13px;height:31px"></i><i style="width:38px;height:35px"></i></div><p class="x-small" style="margin-top:6px">523 Hz 80ms · 659 Hz 80ms · 784 Hz 80ms · 1047 Hz 140ms · 784 Hz 80ms · 1047 Hz 240ms</p></div></div><div class="x-sndc"><button class="btn" data-snd="err">Play Error</button><div><h3 class="x-h3" style="margin:0">Error</h3><p>A try fails and the agent retries. The only sawtooth sound.</p><div class="x-notes" aria-hidden="true"><i style="width:19px;height:11px"></i><i style="width:32px;height:7px"></i></div><p class="x-small" style="margin-top:6px">196 Hz 120ms · 147 Hz 200ms</p></div></div><div class="x-sndc"><button class="btn" data-snd="tick">Play Tick</button><div><h3 class="x-h3" style="margin:0">Tick</h3><p>Small taps: options, switches, the picker, tour steps, a reply arriving.</p><div class="x-notes" aria-hidden="true"><i style="width:3px;height:39px"></i></div><p class="x-small" style="margin-top:6px">1400 Hz 20ms</p></div></div><div class="x-sndc"><button class="btn" data-snd="nav">Play Move</button><div><h3 class="x-h3" style="margin:0">Move</h3><p>Changing screen, opening the palette or the template picker.</p><div class="x-notes" aria-hidden="true"><i style="width:5px;height:28px"></i></div><p class="x-small" style="margin-top:6px">660 Hz 30ms</p></div></div></div></section>
+<section class="x-sec" id="rules"><h2 class="x-h2">Rules</h2><div class="x-g2"><div class="x-box"><span class="lab">When sounds play</span><ul class="x-ul"><li>Only after your first click or key press, never on load.</li><li><kbd>M</kbd> or the speaker button in the sidebar turns them on and off. Settings, Sound has the volume and a Test button.</li><li>Arcade has them on; switching to another template turns them off.</li><li>Each sound is under a third of a second, except Done (0.7s).</li></ul></div>
+<div class="x-box"><span class="lab">How they sound</span><ul class="x-ul"><li>Square waves, like an old console. Error is a sawtooth, so it sounds wrong on purpose.</li><li>Rising notes mean yes, done or go on. Falling notes mean no or stop. Two notes back and forth mean you are needed.</li><li>Every note starts in 10ms and fades out, so nothing clicks.</li><li>A sound is never the only signal: the same thing is always on screen.</li></ul></div></div></section>
+<section class="x-sec" id="code"><h2 class="x-h2">The code</h2><p class="x-p">Ten note lists and one function, using the Web Audio API. No sound files.</p><div class="x-code"><div class="x-codeh"><span class="lab">JS</span><span class="sp"></span><button class="btn sm x-copy" type="button">Copy JS</button></div><pre class="tall"><code>const SEQ = {
+  start: [[523,0.07],[659,0.07],[784,0.07],[1047,0.16]],
+  clear: [[784,0.06],[1175,0.1]],
+  coin: [[988,0.05],[1319,0.12]],
+  gate: [[880,0.09],[660,0.09],[880,0.09],[660,0.14]],
+  yes: [[523,0.05],[659,0.05],[784,0.05],[1047,0.05],[1319,0.14]],
+  no: [[392,0.09],[330,0.09],[262,0.18]],
+  done: [[523,0.08],[659,0.08],[784,0.08],[1047,0.14],[784,0.08],[1047,0.24]],
+  err: [[196,0.12],[147,0.2]],
+  tick: [[1400,0.02]],
+  nav: [[660,0.03]]
+};
+let AC = null, vol = 0.6;
+function tone(f, t, d, type, v) {
+  const o = AC.createOscillator(), g = AC.createGain();
+  o.type = type; o.frequency.value = f;
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(0.07 * vol * v, t + 0.01);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + d);
+  o.connect(g).connect(AC.destination); o.start(t); o.stop(t + d + 0.02);
+}
+function snd(n) {
+  AC = AC || new AudioContext(); if (AC.state === &#39;suspended&#39;) AC.resume();
+  let t = AC.currentTime + 0.01;
+  for (const [f, d] of SEQ[n] || []) {
+    tone(f, t, d, n === &#39;err&#39; ? &#39;sawtooth&#39; : &#39;square&#39;, n === &#39;tick&#39; || n === &#39;nav&#39; ? .4 : 1); t += d;
+  }
+}</code></pre></div></section>
+<footer class="x-ft">
+  <div><img src="/assets/img/wordmark.png" alt="AlterX" width="86" height="14"><p class="x-small">AlterX Interface v1.0. The app, every screen, component, pattern, effect, bot, template and sound, with the code to build them.</p><p class="x-small" style="margin-top:10px">Sister site: <a href="https://github.com/SyedAmeenAli/alterx-Brand-Identity-" rel="noopener">AlterX brand identity ↗</a></p></div>
+  <nav aria-label="All pages"><a href="/">Home</a><a href="/live/">Live app</a><a href="/principles/">Principles</a><a href="/screens/">Screens</a><a href="/components/">Components</a><a href="/patterns/">Patterns</a><a href="/effects/">Effects and motion</a><a href="/bots/">Pixel bots</a><a href="/templates/">Templates</a><a href="/sound/">Sound</a><a href="/writing/">Writing</a><a href="/tokens/">Tokens</a><a href="/app/">The app, full screen</a></nav>
+</footer>
+</div>
+</main>
+</div>
+<script src="/js/engine.js"></script>
+<script src="/js/site.js"></script>
+</body>
+</html>

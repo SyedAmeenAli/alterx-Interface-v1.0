@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Effects and motion · AlterX Interface v1.0</title>
+<meta name="description" content="Things move the way pixels move: in a few hard steps, never a smooth glide. Every effect answers something you did or something that happened.">
+<meta name="theme-color" content="#191919">
+<link rel="icon" type="image/png" href="/assets/img/app-mark.png">
+<link rel="preload" href="/assets/fonts/Silkscreen-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/chillax-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/kit.css">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body class="kit t-arcade" data-page="effects">
+<a class="x-skip" href="#main">Skip to the content</a>
+<header class="x-hd">
+  <button class="ibtn x-menu" aria-label="Menu" aria-expanded="false" aria-controls="sn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="x-logo" href="/" aria-label="AlterX Interface v1.0, home"><img src="/assets/img/wordmark.png" alt="AlterX" width="104" height="17"><span class="tag">Interface v1.0</span></a>
+  <span class="sp"></span>
+  <a class="x-ext" href="https://github.com/SyedAmeenAli/alterx-Brand-Identity-" rel="noopener">Brand identity ↗</a>
+  <a class="btn ink sm" href="/live/">Open the app</a>
+</header>
+<div class="x-shell">
+<nav class="x-sn" id="sn" aria-label="Sections">
+  <a href="/"><i>00</i>Home</a>
+  <span class="lab x-snl">The interface</span>
+  <a href="/live/"><i>01</i>Live app</a><a href="/principles/"><i>02</i>Principles</a><a href="/screens/"><i>03</i>Screens</a><a href="/components/"><i>04</i>Components</a><a href="/patterns/"><i>05</i>Patterns</a><a href="/effects/" aria-current="page"><i>06</i>Effects and motion</a><a href="/bots/"><i>07</i>Pixel bots</a><a href="/templates/"><i>08</i>Templates</a><a href="/sound/"><i>09</i>Sound</a><a href="/writing/"><i>10</i>Writing</a><a href="/tokens/"><i>11</i>Tokens</a>
+  <div class="x-snb"><a href="/app/">The app, full screen ↗</a><a href="https://github.com/SyedAmeenAli/alterx-Brand-Identity-" rel="noopener">AlterX brand identity ↗</a></div>
+</nav>
+<main class="x-mn" id="main">
+<div class="x-in">
+<header class="x-ph"><span class="lab">06 · Effects and motion</span><h1 class="x-h1">Effects and motion</h1><p class="x-lead">Things move the way pixels move: in a few hard steps, never a smooth glide. Every effect answers something you did or something that happened.</p><nav class="x-toc" aria-label="On this page"><a class="chip" href="#all">Every effect</a><a class="chip" href="#timing">Timing</a><a class="chip" href="#reduced">Reduced motion</a><a class="chip" href="#code">The code</a></nav></header>
+
+<section class="x-sec" id="all"><h2 class="x-h2">Every effect</h2><p class="x-p">Press Play on any of them. The names in mint are their timings.</p><div class="x-fx"><div class="x-fxc" data-fx="press"><div class="x-stage" data-live><button class="btn hi">Press me</button></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Press</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>60ms</b></p><p class="x-small" style="color:var(--tx)">Every button drops 4px and loses its shadow while held, like a key.</p><p class="x-small">Used for: All buttons, chips, rows.</p></div><div class="x-fxc" data-fx="burst"><div class="x-stage" data-live><button class="btn go">Approve <kbd>A</kbd></button></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Pixel burst</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>700ms · steps(7)</b></p><p class="x-small" style="color:var(--tx)">Square 6px bits fly out on a 4px grid and fade. Mint for approve and finish, the agent’s colour when you add one, red when a reset completes.</p><p class="x-small">Used for: Approve, a run finishing, add to team, reset.</p></div><div class="x-fxc" data-fx="shake"><div class="x-stage" data-live><div class="pn gatepn" style="padding:14px 16px;width:100%;max-width:300px"><span class="lab">Gate · level 2</span><p style="margin:6px 0 0;color:var(--ink)">Install “decimal-tools”?</p></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Shake</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>400ms · steps(6)</b></p><p class="x-small" style="color:var(--tx)">Hard left and right: 6px, 6px, 4px, 4px. It means no, and always comes with words.</p><p class="x-small">Used for: Reject, stop, refusing to delete, letting go of Hold.</p></div><div class="x-fxc" data-fx="fold"><div class="x-stage" data-live><div class="rrow done" style="width:100%;grid-template-columns:1fr auto"><div><b>Changelog for v1.4</b><div class="t">verified</div></div><span class="tag done">clear</span></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Fold away</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>260ms · steps(4)</b></p><p class="x-small" style="color:var(--tx)">A deleted row slides 24px right, squashes and fades; then the list closes up.</p><p class="x-small">Used for: Delete run, chat, workflow.</p></div><div class="x-fxc" data-fx="undo"><div class="x-stage" data-live><div class="toast on"><span>Run 0040 deleted</span><button>Undo</button><i class="tbar" style="animation-duration:6000ms"></i></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Undo bar</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>6000ms · linear</b></p><p class="x-small" style="color:var(--tx)">The toast after a delete has a mint bar that empties over six seconds. The only smooth motion in the app, because it is a clock.</p><p class="x-small">Used for: Every delete.</p></div><div class="x-fxc" data-fx="hold"><div class="x-stage" data-live><button class="btn bad hold"><span class="fill"></span><span class="lbl">Hold to reset</span></button></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Hold fill</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>1200ms · steps(12)</b></p><p class="x-small" style="color:var(--tx)">Red fills the button while you hold, in twelve steps you can count. Let go early and it drains in three.</p><p class="x-small">Used for: Reset everything.</p></div><div class="x-fxc" data-fx="flash"><div class="x-stage" data-live><div style="display:flex;gap:10px;padding-top:40px"><div class="tile d" style="width:120px"><div class="box" style="height:84px"><span class="no">Stage 02</span><b>Design</b></div></div><div class="tile r" style="width:120px"><div class="box" style="height:84px"><span class="no">Stage 03</span><b>Build</b></div></div></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Tile flash and coin</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>600ms · steps(3) · coin 900ms · steps(6)</b></p><p class="x-small" style="color:var(--tx)">When a stage clears its tile flashes mint and the cost floats up 46px as a coin.</p><p class="x-small">Used for: Run map, every stage (coins in Arcade).</p></div><div class="x-fxc" data-fx="walk"><div class="x-stage" data-live><div class="x-walk"><div class="sprite"><span class="say">working</span><img class="av" data-bot="dev-1" data-mood="work" alt=""></div><div class="x-wt"><i class="r"></i><i></i><i></i><i></i></div></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Walk</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>450ms · steps(6)</b></p><p class="x-small" style="color:var(--tx)">The run’s bot walks to the next stage in six hops, and bobs 4px in two steps while it works.</p><p class="x-small">Used for: Run map.</p></div><div class="x-fxc" data-fx="blink"><div class="x-stage" data-live><div class="blocks"><i class="d"></i><i class="d"></i><i class="w"></i><i class="r"></i><i></i></div><span class="px" style="color:var(--hi);animation:blink 1s steps(2) infinite">Press start</span></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Blink</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>1000ms · steps(2)</b></p><p class="x-small" style="color:var(--tx)">Anything waiting for you blinks on and off; it never fades. Waiting squares blink faster, every 600ms.</p><p class="x-small">Used for: Stage squares, today’s chart column, the settings marker, “Press start”.</p></div><div class="x-fxc" data-fx="think"><div class="x-stage" data-live><span class="think"><i></i><i></i><i></i></span></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Typing</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>900ms · steps(2)</b></p><p class="x-small" style="color:var(--tx)">Three white squares hop 5px, each 150ms behind the last, while AlterX writes a reply.</p><p class="x-small">Used for: Chat.</p></div><div class="x-fxc" data-fx="msg"><div class="x-stage" data-live><div class="msg ai" style="margin:0;width:100%"><img class="av" data-axmark alt=""><div class="txt" style="font-size:15px"><p>Here is a plan based on your Hotfix workflow.</p></div></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Message in</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>300ms · steps(4)</b></p><p class="x-small" style="color:var(--tx)">A new chat message rises 8px into place in four steps.</p><p class="x-small">Used for: Chat.</p></div><div class="x-fxc" data-fx="toast"><div class="x-stage" data-live><div class="toast on"><span>Workflow saved</span></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Toast</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>200ms · steps(4)</b></p><p class="x-small" style="color:var(--tx)">A toast slides up into place in four steps and leaves after 2.2 seconds, or 5–6 with an action.</p><p class="x-small">Used for: Every toast.</p></div><div class="x-fxc" data-fx="switch"><div class="x-stage" data-live><button class="tg on" aria-label="Switch"></button></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Switch</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>120ms · steps(3)</b></p><p class="x-small" style="color:var(--tx)">The knob jumps across in three steps.</p><p class="x-small">Used for: Settings, agents, the workflow editor.</p></div><div class="x-fxc" data-fx="trash"><div class="x-stage" data-live><div class="rrow done x-trash" style="width:100%;grid-template-columns:1fr auto 30px"><div><b>Retry logic for webhooks</b><div class="t">verified</div></div><span class="tag done">clear</span><button class="del" aria-label="Delete"><svg class="ic" viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM5 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM5 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM5 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1z"/></svg></button></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Trash can appears</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>120ms · steps(2)</b></p><p class="x-small" style="color:var(--tx)">The trash can on a row appears in two steps when you point at the row.</p><p class="x-small">Used for: Run rows, recent chats.</p></div><div class="x-fxc" data-fx="meter"><div class="x-stage" data-live><div class="meter" style="width:100%"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Budget blocks</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>650ms a beat</b></p><p class="x-small" style="color:var(--tx)">Blocks fill one at a time as a run spends; past 80% they turn red.</p><p class="x-small">Used for: Run map, Home.</p></div><div class="x-fxc" data-fx="frame"><div class="x-stage" data-live><div style="display:grid;justify-items:center;gap:6px"><img class="" data-bot="ops" data-mood="idle" alt="" style="width:80px;height:80px;image-rendering:pixelated"><span class="lab x-fl">idle</span></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Bot frames</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>230ms a frame</b></p><p class="x-small" style="color:var(--tx)">Every bot on screen runs on one clock, each at its own phase, so they never move in sync. Play changes the mood.</p><p class="x-small">Used for: Everywhere a bot appears.</p></div><div class="x-fxc" data-fx="hop"><div class="x-stage" data-live><img class="" data-bot="deploy" data-mood="idle" alt="" style="width:80px;height:80px;image-rendering:pixelated"></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Happy hop</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>900ms · steps(3)</b></p><p class="x-small" style="color:var(--tx)">A bot that has finished hops 12% of its height, three steps up and down.</p><p class="x-small">Used for: A cleared run, the Done mood.</p></div><div class="x-fxc" data-fx="wipe"><div class="x-stage" data-live><div class="x-wipe"><span class="px">AlterX</span></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Intro wipe</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>450ms · steps(6)</b></p><p class="x-small" style="color:var(--tx)">The intro screen closes towards its middle line in six steps.</p><p class="x-small">Used for: Press start.</p></div><div class="x-fxc" data-fx="crt"><div class="x-stage" data-live><div class="x-crt"><span class="px">Level clear</span></div></div><div class="x-fxh"><h3 class="x-h3" style="margin:0">Scanlines</h3><button class="btn sm" data-play>Play</button></div><p class="x-small"><b>still</b></p><p class="x-small" style="color:var(--tx)">An optional screen texture: thin dark lines every 3px, like an old monitor. Off by default; Settings, Look.</p><p class="x-small">Used for: Whole app.</p></div></div></section>
+<section class="x-sec" id="timing"><h2 class="x-h2">Timing</h2><p class="x-p">Every duration in the app. Steps are the number of hard jumps; nothing eases.</p><div class="x-tw"><table class="x-t "><thead><tr><th>Name</th><th>Time</th><th>Steps</th><th>Used for</th></tr></thead><tbody><tr><td class="px">press</td><td class="nw">60ms</td><td class="nw">—</td><td>A button drops 4px while held</td></tr><tr><td class="px">tick</td><td class="nw">120ms</td><td class="nw">steps(2–3)</td><td>Switch knob, trash can appearing</td></tr><tr><td class="px">toast</td><td class="nw">200ms</td><td class="nw">steps(4)</td><td>Toast slides in</td></tr><tr><td class="px">frame</td><td class="nw">230ms</td><td class="nw">1 frame</td><td>One frame of a bot</td></tr><tr><td class="px">fold</td><td class="nw">260ms</td><td class="nw">steps(4)</td><td>A deleted row folds away</td></tr><tr><td class="px">in</td><td class="nw">300ms</td><td class="nw">steps(4)</td><td>A chat message arrives</td></tr><tr><td class="px">shake</td><td class="nw">400ms</td><td class="nw">steps(6)</td><td>Reject, stop, refuse</td></tr><tr><td class="px">walk</td><td class="nw">450ms</td><td class="nw">steps(6)</td><td>The bot walks to the next stage</td></tr><tr><td class="px">wipe</td><td class="nw">450ms</td><td class="nw">steps(6)</td><td>The intro screen closes</td></tr><tr><td class="px">flash</td><td class="nw">600ms</td><td class="nw">steps(3)</td><td>A stage tile clears</td></tr><tr><td class="px">beat</td><td class="nw">650ms</td><td class="nw">—</td><td>Runs move forward one step</td></tr><tr><td class="px">burst</td><td class="nw">700ms</td><td class="nw">steps(7)</td><td>Approve, finish, add to team</td></tr><tr><td class="px">coin</td><td class="nw">900ms</td><td class="nw">steps(6)</td><td>A coin floats up from a tile</td></tr><tr><td class="px">blink</td><td class="nw">1000ms</td><td class="nw">steps(2)</td><td>Anything waiting for you</td></tr><tr><td class="px">hold</td><td class="nw">1200ms</td><td class="nw">steps(12)</td><td>Hold to confirm</td></tr><tr><td class="px">undo</td><td class="nw">6000ms</td><td class="nw">linear</td><td>The undo bar: the only smooth motion</td></tr></tbody></table></div></section>
+<section class="x-sec" id="reduced"><h2 class="x-h2">Reduced motion</h2><p class="x-p">Nothing important is ever shown only by movement: the words and colours carry the same message.</p><div class="x-g2"><div class="x-box"><span class="lab">When it switches off</span><ul class="x-ul"><li>Turn on <b>Reduce motion</b> in the app’s Settings, Look.</li><li>Or turn on reduced motion in your device’s settings: the app and this site follow <code class="x-c">prefers-reduced-motion</code>.</li></ul></div>
+<div class="x-box"><span class="lab">What happens</span><ul class="x-ul"><li>Bots stand still on their first frame.</li><li>No bursts, shakes, blinks, bobbing or walking.</li><li>Deleted rows go at once instead of folding.</li><li>Scrolling jumps instead of sliding.</li><li>The hold button fills at once at the end of the 1.2 seconds.</li></ul></div></div></section>
+<section class="x-sec" id="code"><h2 class="x-h2">The code</h2><p class="x-p">The keyframes, exactly as the app has them, and the burst, which is a few lines of script.</p><div class="x-code2"><div class="x-code"><div class="x-codeh"><span class="lab">CSS</span><span class="sp"></span><button class="btn sm x-copy" type="button">Copy CSS</button></div><pre class="tall"><code>@keyframes blink {
+  50%{opacity:.35}
+}
+@keyframes in {
+  from{opacity:0;transform:translateY(8px)}
+  to{opacity:1;transform:none}
+}
+@keyframes hop {
+  50%{transform:translateY(-5px)}
+}
+@keyframes bob {
+  50%{transform:translate(-50%,-4px)}
+}
+@keyframes coin {
+  to{transform:translate(-50%,-46px);opacity:0}
+}
+@keyframes wipe {
+  to{clip-path:inset(50% 0 50% 0)}
+}
+@keyframes hop {
+  0%,100%{transform:translateY(0)}
+  40%{transform:translateY(-12%)}
+}
+@keyframes pxbit {
+  0%{transform:translate(-50%,-50%) scale(1);opacity:1}
+  70%{opacity:1}
+  100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.5);opacity:0}
+}
+@keyframes shake {
+  0%,100%{translate:0}
+  20%{translate:-6px}
+  40%{translate:6px}
+  60%{translate:-4px}
+  80%{translate:4px}
+}
+@keyframes flash {
+  0%{background:color-mix(in srgb,var(--go) 35%,var(--pn));box-shadow:0 0 0 4px color-mix(in srgb,var(--go) 30%,transparent)}
+  100%{}
+}
+@keyframes gone {
+  to{opacity:0;transform:translateX(24px) scaleY(.6)}
+}
+@keyframes tbar {
+  to{transform:scaleX(0)}
+}
+body.still * {
+  animation:none!important;
+  transition:none!important;
+}
+.px-bit {
+  position:fixed;
+  width:6px;
+  height:6px;
+  z-index:120;
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+  animation:pxbit .7s steps(7) forwards;
+}
+.shake {
+  animation:shake .4s steps(6)!important;
+}
+.tile.flash .box {
+  animation:flash .6s steps(3);
+}
+.gone {
+  animation:gone .26s steps(4) forwards;
+  pointer-events:none;
+}
+.toast .tbar {
+  position:absolute;
+  left:0;
+  bottom:0;
+  height:3px;
+  width:100%;
+  background:var(--go);
+  transform-origin:left;
+  animation:tbar linear forwards;
+}</code></pre></div>
+<div class="x-code"><div class="x-codeh"><span class="lab">JS</span><span class="sp"></span><button class="btn sm x-copy" type="button">Copy JS</button></div><pre class="tall"><code>function burst(el, color = &#39;#35EFC0&#39;, n = 16) {
+  if (matchMedia(&#39;(prefers-reduced-motion: reduce)&#39;).matches) return;
+  const b = el.getBoundingClientRect(), cx = b.left + b.width / 2, cy = b.top + b.height / 2;
+  for (let k = 0; k &lt; n; k++) {
+    const p = document.createElement(&#39;i&#39;); p.className = &#39;px-bit&#39;;
+    const a = (k / n) * Math.PI * 2 + Math.random() * .4, d = 40 + Math.random() * 46;
+    p.style.cssText = `left:${cx}px;top:${cy}px;background:${k % 4 === 3 ? &#39;#F4F4F2&#39; : color};`
+      + `--dx:${Math.round(Math.cos(a) * d / 4) * 4}px;--dy:${Math.round(Math.sin(a) * d / 4) * 4}px`;
+    document.body.appendChild(p); setTimeout(() =&gt; p.remove(), 720);
+  }
+}
+function shake(el) {
+  el.classList.remove(&#39;shake&#39;); void el.offsetWidth; el.classList.add(&#39;shake&#39;);
+  setTimeout(() =&gt; el.classList.remove(&#39;shake&#39;), 420);
+}</code></pre></div></div></section>
+<footer class="x-ft">
+  <div><img src="/assets/img/wordmark.png" alt="AlterX" width="86" height="14"><p class="x-small">AlterX Interface v1.0. The app, every screen, component, pattern, effect, bot, template and sound, with the code to build them.</p><p class="x-small" style="margin-top:10px">Sister site: <a href="https://github.com/SyedAmeenAli/alterx-Brand-Identity-" rel="noopener">AlterX brand identity ↗</a></p></div>
+  <nav aria-label="All pages"><a href="/">Home</a><a href="/live/">Live app</a><a href="/principles/">Principles</a><a href="/screens/">Screens</a><a href="/components/">Components</a><a href="/patterns/">Patterns</a><a href="/effects/">Effects and motion</a><a href="/bots/">Pixel bots</a><a href="/templates/">Templates</a><a href="/sound/">Sound</a><a href="/writing/">Writing</a><a href="/tokens/">Tokens</a><a href="/app/">The app, full screen</a></nav>
+</footer>
+</div>
+</main>
+</div>
+<script src="/js/engine.js"></script>
+<script src="/js/site.js"></script>
+</body>
+</html>
